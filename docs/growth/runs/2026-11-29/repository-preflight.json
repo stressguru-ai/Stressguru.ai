@@ -1,0 +1,20 @@
+{
+  "observedAt": "2026-11-29T15:02:00Z",
+  "sourceHead": "26aff58587db5db86cae6b277291d73692ecd466",
+  "githubRepository": "stressguru-ai/Stressguru.ai",
+  "githubBranch": "main",
+  "githubMainBeforeRun": "48ad5f9d8a8e0f4d3aab4e78372718d6210e4c48",
+  "account": "stressguru-ai",
+  "writePermission": true,
+  "concurrentCommitsPreserved": [
+    "\u001b[33m48ad5f9\u001b[m Remove duplicate '#test' entries in README",
+    "\u001b[33m09f1cb1\u001b[m Fix formatting in README.md",
+    "\u001b[33m163ce36\u001b[m Add test header to README.md"
+  ],
+  "rootTodoSha256": "ef5a4f5f5088009b8c90a0232fe20efd2e41a52f563a5692aa9a3e44b1b060d9",
+  "databaseAccessed": false,
+  "classifierCommitPresentOnGithubMain": true,
+  "classifierCommit": "fd377900f6d1cf823338a2a1215bfea02eea965b",
+  "classifierVerification": "git merge-base --is-ancestor against fetched GitHub main",
+  "autoPublish": false
+}

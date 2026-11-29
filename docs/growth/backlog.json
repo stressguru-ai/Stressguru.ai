@@ -287,8 +287,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/public-new-blogs.json",
     "description": "All 12 additional public articles return homepage initial title/canonical. Existing publication fallback keeps pages available after JS, but no current article snapshot exists in the generated package. Review preserving published source content in snapshots or a scoped public renderer; no rewrite or DB edit authorized here.",
-    "lastObservedAt": "2026-11-22",
-    "latestObservationArtifact": "docs/growth/runs/2026-11-22/audit-summary.json"
+    "lastObservedAt": "2026-11-29",
+    "latestObservationArtifact": "docs/growth/runs/2026-11-29/audit-summary.json"
   },
   {
     "id": "new-blog-remote-image-regression",
@@ -304,8 +304,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/representative-live.json",
     "description": "The public API lists 12 remote blog hero URLs. Existing avatars remain local and correct. An approved asset-localization/data update is needed; this run neither rewrites DB image fields nor alters assets.",
-    "lastObservedAt": "2026-11-22",
-    "latestObservationArtifact": "docs/growth/runs/2026-11-22/representative-live.json"
+    "lastObservedAt": "2026-11-29",
+    "latestObservationArtifact": "docs/growth/runs/2026-11-29/representative-live.json"
   },
   {
     "id": "history-measurement-classification",
@@ -313,7 +313,7 @@
     "title": "Do not treat unmeasured or inconclusive history as measured evidence",
     "type": "agent-utility-fix",
     "path": "scripts/growth/decision-engine.mjs",
-    "status": "completed-locally-github-write-blocked",
+    "status": "shipped-awaiting-growth-measurement",
     "evidenceObserved": true,
     "evidenceScore": 100,
     "impact": 70,
@@ -324,11 +324,17 @@
     "measurementObserved": false,
     "technicalValidationObserved": true,
     "evidenceSource": "docs/growth/runs/2026-11-15/decision-comparison.json",
-    "outcome": "Deterministic classifier corrected; website growth unmeasured",
+    "outcome": "Deterministic classifier corrected and verified on GitHub main; website growth remains unmeasured",
     "reversal": "Review then revert the exact outcome-label matcher and regression fixtures; no automatic rollback",
     "preparedCodeCommit": "fd377900f6d1cf823338a2a1215bfea02eea965b",
     "sourceCodeCommit": "62c741cd8c705981f58eb5b3f61444a3ecb1003f",
-    "githubPushed": false,
-    "deliveryBlocker": "fatal: could not read Username for https://github.com: terminal prompts disabled"
+    "githubPushed": true,
+    "deliveryBlocker": null,
+    "deliveryRepository": "stressguru-ai/Stressguru.ai",
+    "deliverySha": "fd377900f6d1cf823338a2a1215bfea02eea965b",
+    "deliveredAt": "2026-11-25T16:52:18Z",
+    "deliveryVerifiedAt": "2026-11-29T15:10:06.675840+00:00",
+    "deliveryVerificationArtifact": "docs/growth/runs/2026-11-29/repository-preflight.json",
+    "previousDeliveryBlocker": "fatal: could not read Username for https://github.com: terminal prompts disabled"
   }
 ]

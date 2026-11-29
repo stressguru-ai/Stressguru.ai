@@ -1,0 +1,7 @@
+# Headspace observation
+
+- **Observed:** November 29, 2026
+- **Current official finding:** **Available.** Headspace’s official homepage states that the app is currently available on Apple and Android devices and continues to present meditation, mindfulness, sleep, coaching, and related mental-health resources. The homepage still shows a 50%-off annual promotion marked “Limited time only,” but it is undated and is not treated as a new announcement. Headspace’s official press page also lists a dated September 16, 2026 latest press release, “Sword to acquire Headspace, bringing AI Care to the world’s most trusted mental health brand.”
+- **Prior comparison:** **No verified availability change.** The Apple/Android availability and broad service presentation remain consistent with the November 22 baseline. The homepage’s current promotional checkout destination and campaign presentation are not evidence of a product or availability change. The September 16 acquisition item is a substantive dated announcement now listed on the official press page, but it does not by itself establish a change to consumer app availability.
+
+**Sources:** [Headspace homepage](https://www.headspace.com/), accessed November 29, 2026. [Headspace press and media](https://www.headspace.com/press-and-media), accessed November 29, 2026; the page lists the September 16, 2026 announcement and links to the release.
