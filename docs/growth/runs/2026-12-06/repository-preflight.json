@@ -1,0 +1,16 @@
+{
+  "observedAt": "2026-12-06T15:03:41.297990+00:00",
+  "sourceHead": "603acca8cc164da808df7bce91ac4af898e3a9e6",
+  "sourceOriginFetched": true,
+  "sourceOriginDivergence": "0\t0",
+  "githubRepository": "stressguru-ai/Stressguru.ai",
+  "githubBranch": "main",
+  "githubMainBeforeRun": "5b91e0db04f73ff7232d46bf68bb5629cf435e19",
+  "githubDivergence": "0\t0",
+  "authenticatedAccount": "stressguru-ai",
+  "repositoryPushPermission": true,
+  "rootTodoSha256": "ef5a4f5f5088009b8c90a0232fe20efd2e41a52f563a5692aa9a3e44b1b060d9",
+  "autoPublish": false,
+  "databaseAccessed": false,
+  "newAutomationCreated": false
+}

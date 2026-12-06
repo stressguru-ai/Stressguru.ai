@@ -1,0 +1,91 @@
+{
+  "runId": "2026-12-06",
+  "updatedAt": "2026-12-06T15:05:26.627291+00:00",
+  "stage": "validated-pending-github-delivery",
+  "repositoryScope": "Derived from checked-in sitemap, route source, generated guide/blog JSON, and local image files. This is not live AWS, deployment, crawl, analytics, or database evidence.",
+  "counts": {
+    "publicRoutes": 228,
+    "guides": 160,
+    "publishedBlogPackage": 43,
+    "localImages": 54
+  },
+  "audit": {
+    "artifact": "docs/growth/runs/2026-12-06/public-expanded.json",
+    "totals": {
+      "checked": 240,
+      "http200": 240,
+      "failures": 0
+    },
+    "javascriptExecuted": false
+  },
+  "liveBlogCoverage": {
+    "status": "observed",
+    "sourceRouteCount": 228,
+    "discoveredPublishedBlogs": 55,
+    "publicBlogsMissingFromSource": [
+      "/blogs/decision-fatigue-at-work-a-10-minute-reset-for-too-many-choices-muflyb67",
+      "/blogs/how-to-get-out-of-freeze-mode-when-overwhelmed-mvqrghw0",
+      "/blogs/how-to-stop-being-irritable-after-work-mvjmjobv",
+      "/blogs/how-to-stop-crying-at-work-a-private-5-minute-reset-muply6iz",
+      "/blogs/how-to-stop-doomscrolling-at-night-a-10-minute-reset-that-protects-your-sleep-mucr4mie",
+      "/blogs/how-to-stop-email-anxiety-before-it-steals-your-evening-mv6rced4",
+      "/blogs/how-to-stop-feeling-behind-all-the-time-mv9m5bhm",
+      "/blogs/how-to-stop-feeling-overstimulated-mvgria2j",
+      "/blogs/how-to-stop-people-pleasing-at-work-mvtmcgwd",
+      "/blogs/how-to-stop-replaying-a-conversation-in-your-head-muzlzvhm",
+      "/blogs/how-to-stop-the-sunday-scaries-before-monday-muwr6xvn",
+      "/blogs/how-to-take-a-mental-health-day-without-feeling-guilty-mumr2yik"
+    ],
+    "reason": null,
+    "artifact": "docs/growth/runs/2026-12-06/public-blog-discovery.json"
+  },
+  "metricsStatus": "unavailable",
+  "aiBenchmarkStatus": "untested",
+  "github": {
+    "status": "pending-delivery",
+    "repository": "stressguru-ai/Stressguru.ai",
+    "branch": "main",
+    "sha": null,
+    "remoteMainBeforeRun": "5b91e0db04f73ff7232d46bf68bb5629cf435e19",
+    "failedStage": null
+  },
+  "schedule": "enabled",
+  "nextStage": "Commit only validated audit/tracking records, preserve GitHub main, push normally and verify actual remote payload",
+  "applicationSourceChanged": false,
+  "implementedChanges": [],
+  "recordChanges": [
+    "Fresh public and local HTTP audits, source review and six official competitor observations",
+    "Refresh unresolved blog observations and experiment public evidence without inventing measurements",
+    "Update this timer execution in local tracking only"
+  ],
+  "auditSummaryArtifact": "docs/growth/runs/2026-12-06/audit-summary.json",
+  "validation": {
+    "checkedAt": "2026-12-06T15:05:26.627291+00:00",
+    "status": "passed",
+    "commands": [
+      "pnpm check",
+      "pnpm test",
+      "pnpm audit:content",
+      "pnpm build",
+      "node scripts/growth/verify-http.mjs --run-id 2026-12-06"
+    ],
+    "testFiles": 13,
+    "testsPassed": 117,
+    "contentErrors": 0,
+    "contentWarnings": 0,
+    "generatedSnapshots": 228,
+    "localSourceRoutesHttp200": 228,
+    "localHighSeverityFindings": 0,
+    "coreMissingPrivateHttpChecksPassed": 10,
+    "scope": "Existing database-free checks; not AWS deployment or field measurement",
+    "logSha256": "5b8e505bbd2ac704815c0d48e986e5541d1a0fb2a2095dc4ac6fc579b646a5f8",
+    "stagedReleaseGuard": "passed",
+    "intendedFiles": 28,
+    "stagedScope": "docs/growth audit/tracking records only; root todo, protected records, application files, images, SQL and infrastructure excluded"
+  },
+  "report": "docs/growth/reports/2026-12-06.md",
+  "databaseAccessed": false,
+  "deploymentPerformed": false,
+  "automationModified": false,
+  "rootTodoUnchanged": true
+}

@@ -28,8 +28,8 @@
     "reviewDateBasis": "confirmed AWS deployment date, not code-authoring date",
     "automaticReversal": false,
     "publicBehaviorVerified": true,
-    "lastPublicObservationAt": "2026-11-29",
-    "observationArtifact": "docs/growth/runs/2026-11-29/representative-live.json",
+    "lastPublicObservationAt": "2026-12-06",
+    "observationArtifact": "docs/growth/runs/2026-12-06/representative-live.json",
     "deploymentDateKnown": false
   }
 ]

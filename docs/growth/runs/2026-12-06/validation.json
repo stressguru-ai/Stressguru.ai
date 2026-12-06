@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-06T15:05:26.627291+00:00",
+  "status": "passed",
+  "commands": [
+    "pnpm check",
+    "pnpm test",
+    "pnpm audit:content",
+    "pnpm build",
+    "node scripts/growth/verify-http.mjs --run-id 2026-12-06"
+  ],
+  "testFiles": 13,
+  "testsPassed": 117,
+  "contentErrors": 0,
+  "contentWarnings": 0,
+  "generatedSnapshots": 228,
+  "localSourceRoutesHttp200": 228,
+  "localHighSeverityFindings": 0,
+  "coreMissingPrivateHttpChecksPassed": 10,
+  "scope": "Existing database-free checks; not AWS deployment or field measurement",
+  "logSha256": "5b8e505bbd2ac704815c0d48e986e5541d1a0fb2a2095dc4ac6fc579b646a5f8",
+  "stagedReleaseGuard": "passed",
+  "intendedFiles": 28,
+  "stagedScope": "docs/growth audit/tracking records only; root todo, protected records, application files, images, SQL and infrastructure excluded"
+}

@@ -1,0 +1,15 @@
+{
+  "observedDate": "2026-12-06",
+  "source": "Read-only inspection of connectors visible to the current session and saved observation records",
+  "githubEnabled": true,
+  "namedKeywordTools": {"Ahrefs": "disabled", "Semrush": "disabled", "Ubersuggest": "disabled"},
+  "gsc": {"observed": false, "reason": "No authorized StressGuru property observations or named GSC connection established"},
+  "ga4": {"observed": false, "reason": "No authorized StressGuru property observations or named GA4 connection established; Manus analytics is not GA4 evidence"},
+  "bingWebmaster": {"observed": false, "reason": "No authorized StressGuru property observations or named Bing Webmaster connection established"},
+  "appStoreAttribution": {"observed": false, "reason": "No authorized install or conversion observations established"},
+  "keywordDemand": {"observed": false, "commercialSeeds": 30, "sourceGroundedProblemPhrases": 671, "reason": "Seeded commercial phrases and source-grounded problem inventory are not observed query demand"},
+  "aiCitationBenchmark": {"promptCount": 25, "actualObservationCount": 0, "observed": false, "reason": "No documented engine-session responses with visibly cited URLs collected; general search and built-in LLM responses are not substituted"},
+  "coreWebVitals": {"observed": false, "reason": "No field measurements collected; request timing and build chunk warnings are not field LCP, INP or CLS"},
+  "connectionsChanged": false,
+  "databaseAccessed": false
+}

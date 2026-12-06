@@ -1,0 +1,28 @@
+{
+  "observedAt": "2026-12-06T15:03:40.442737+00:00",
+  "method": "Read assignments from the current Guru HTML-referenced JavaScript; no browser rendering or deployment SHA inferred",
+  "approvedGitHubCommit": "574c28850387056de08d532da47caadb698df75a",
+  "rows": [
+    {
+      "guru": "Anxiety Guru",
+      "page": "/gurus/anxiety",
+      "status": "observed",
+      "asset": "https://stressguru.ai/assets/index-mnh7ctq4.js",
+      "assetSha256": "7af89ed874df144437207f39310a07a6ac18c028735198ea23f1c1e103f87878",
+      "heroImage": "/images/xzxYBEiYFEVfANIo.jpg",
+      "avatarImage": "/images/RjEvlDvMOtWTRzEq.png",
+      "approvedMappingPresent": true
+    },
+    {
+      "guru": "Relationship Guru",
+      "page": "/gurus/relationship",
+      "status": "observed",
+      "asset": "https://stressguru.ai/assets/index-mnh7ctq4.js",
+      "assetSha256": "7af89ed874df144437207f39310a07a6ac18c028735198ea23f1c1e103f87878",
+      "heroImage": "/images/cbBkKzHOhCgwDsEl.jpg",
+      "avatarImage": "/images/RiYvCLRiSOOKHHcr.png",
+      "approvedMappingPresent": true
+    }
+  ],
+  "status": "observed"
+}
