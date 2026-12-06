@@ -1,6 +1,9 @@
 {
   "runId": "2026-12-06",
   "artifact": "docs/growth/runs/2026-12-06/run.json",
-  "stage": "validated-pending-github-delivery",
-  "githubDeliveryStatus": "pending-delivery"
+  "stage": "delivered-verified",
+  "githubDeliveryStatus": "delivered-verified",
+  "verifiedPayloadSha": "7b0d668b134a05bb131ae9de8c051920ec9fd119",
+  "verifiedAt": "2026-12-06T15:06:46.727280+00:00",
+  "verificationArtifact": "docs/growth/runs/2026-12-06/github-delivery.json"
 }

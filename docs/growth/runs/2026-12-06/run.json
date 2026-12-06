@@ -1,7 +1,7 @@
 {
   "runId": "2026-12-06",
-  "updatedAt": "2026-12-06T15:05:26.627291+00:00",
-  "stage": "validated-pending-github-delivery",
+  "updatedAt": "2026-12-06T15:06:46.727280+00:00",
+  "stage": "delivered-verified",
   "repositoryScope": "Derived from checked-in sitemap, route source, generated guide/blog JSON, and local image files. This is not live AWS, deployment, crawl, analytics, or database evidence.",
   "counts": {
     "publicRoutes": 228,
@@ -42,15 +42,20 @@
   "metricsStatus": "unavailable",
   "aiBenchmarkStatus": "untested",
   "github": {
-    "status": "pending-delivery",
+    "status": "delivered-verified",
     "repository": "stressguru-ai/Stressguru.ai",
     "branch": "main",
-    "sha": null,
-    "remoteMainBeforeRun": "5b91e0db04f73ff7232d46bf68bb5629cf435e19",
-    "failedStage": null
+    "sha": "7b0d668b134a05bb131ae9de8c051920ec9fd119",
+    "verifiedPayloadSha": "7b0d668b134a05bb131ae9de8c051920ec9fd119",
+    "sourceAuditCommit": "fdf92b4ef42f47dade697dc9ed975bab2988034c",
+    "verifiedAt": "2026-12-06T15:06:46.727280+00:00",
+    "verificationMethod": "git ls-remote origin refs/heads/main",
+    "failedStage": null,
+    "receiptArtifact": "docs/growth/runs/2026-12-06/github-delivery.json",
+    "verificationScope": "Exact audit payload on main; receipt tip verified separately in this session"
   },
   "schedule": "enabled",
-  "nextStage": "Commit only validated audit/tracking records, preserve GitHub main, push normally and verify actual remote payload",
+  "nextStage": "Separate deployment agent handles AWS; reviewed blog gaps and real measurement remain outstanding",
   "applicationSourceChanged": false,
   "implementedChanges": [],
   "recordChanges": [
