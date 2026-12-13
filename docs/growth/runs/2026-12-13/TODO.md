@@ -10,8 +10,8 @@
 - [x] Run required database-free TypeScript, tests, content, build and local HTTP checks.
 - [x] Update observed tracking records and write the weekly report.
 - [x] Check exact intended/staged release scope and root checklist hash.
-- [ ] Commit/save the authorized source delta and deliver it normally to GitHub main.
-- [ ] Verify actual remote payload and ship the documentation-only delivery receipt.
-- [ ] Verify final remote tip, exact record blobs and preserved assets/work.
+- [x] Commit/save the authorized source delta and deliver it normally to GitHub main.
+- [x] Verify actual remote payload and prepare its documentation-only delivery receipt.
+- [x] Verify delivered payload tip, exact record blobs and preserved assets/work. Receipt tip is verified separately after its push.
 
 Scope: no AWS deployment, database access, infrastructure or automation modification. Keep protected policy, approvals, website copy, Guru mappings and image assets unchanged unless a separately authorized repair is justified.
