@@ -1,0 +1,328 @@
+{
+  "observedAt": "2026-12-13T15:16:52.779Z",
+  "method": "curl transport diagnostic of ten routes still timed out with Node; same audit user-agent; original observations preserved",
+  "javascriptExecuted": false,
+  "routes": [
+    {
+      "url": "https://stressguru.ai/relationship-stress/loneliness-and-stress",
+      "finalUrl": "https://stressguru.ai/relationship-stress/loneliness-and-stress",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Loneliness and Stress: Practical Steps for Women | StressGuru",
+      "description": "Understand how loneliness and stress feed each other. Use quick tools, boundary scripts, and caregiving tips to rebuild connection at work and home today.",
+      "canonical": "https://stressguru.ai/relationship-stress/loneliness-and-stress",
+      "h1s": [
+        "Loneliness and Stress: Rebuilding Real Connection"
+      ],
+      "textCharacters": 7493,
+      "textHash": "2172cdd56bfaf3969dbe91e184ce0308f2cba16b14d5c8a03ee04ee989093d0f",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/relationship-stress",
+        "/relationship-stress/mental-load",
+        "/relationship-stress/parenting-stress",
+        "/relationship-stress/setting-boundaries-at-work",
+        "/stress-relief",
+        "/calm-and-mindfulness",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/stress-and-gut-health",
+      "finalUrl": "https://stressguru.ai/learn/stress-and-gut-health",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Stress and Gut Health: Practical Tips for Workdays | StressGuru",
+      "description": "See how stress can affect digestion at work and home. Get simple meal, meeting, and sleep tactics, quick relief steps, and scripts to protect breaks.",
+      "canonical": "https://stressguru.ai/learn/stress-and-gut-health",
+      "h1s": [
+        "Stress and Gut Health"
+      ],
+      "textCharacters": 8059,
+      "textHash": "f85b3306c0d666cf09466b721fd76a01176ae88cbfcab1ed6eff53430e18c0c7",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/learn/stress-and-sleep-science",
+        "/learn/seasonal-stress-patterns",
+        "/learn/what-is-resilience",
+        "/learn/stress-and-relationships",
+        "/science-and-safety",
+        "/app"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/stress-and-sleep-science",
+      "finalUrl": "https://stressguru.ai/learn/stress-and-sleep-science",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Stress and sleep science: Why they affect each other | StressGuru",
+      "description": "Explore how stress disrupts sleep and what to try: a worry journal, consistent schedule, and when to seek CBT-I or medical help for chronic insomnia.",
+      "canonical": "https://stressguru.ai/learn/stress-and-sleep-science",
+      "h1s": [
+        "What science says about stress and sleep"
+      ],
+      "textCharacters": 4564,
+      "textHash": "8977a91eb0e58a10fb096f56d6a4dc43477d3b8d538579be0e114f433f7a0887",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/learn/what-is-resilience",
+        "/learn/stress-and-gut-health",
+        "/learn/stress-and-3am-waking",
+        "/learn/seasonal-stress-patterns",
+        "/science-and-safety",
+        "/app"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/what-is-resilience",
+      "finalUrl": "https://stressguru.ai/learn/what-is-resilience",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "What is resilience and how to build it at work | StressGuru",
+      "description": "Learn a clear definition of resilience, how it relates to workplace control, and a short plan to recover after setbacks while addressing structural stressors.",
+      "canonical": "https://stressguru.ai/learn/what-is-resilience",
+      "h1s": [
+        "Resilience: what it is and how to grow it"
+      ],
+      "textCharacters": 4255,
+      "textHash": "656d2f07d6e6fa425bf31531600e67a518e7015814757b3cc2d0512012986eb9",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/learn/stress-and-3am-waking",
+        "/learn/stress-and-sleep-science",
+        "/learn/apple-watch-does-not-diagnose-stress",
+        "/learn/stress-and-gut-health",
+        "/science-and-safety",
+        "/app"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/stress-and-3am-waking",
+      "status": null,
+      "error": "curl transport diagnostic failed or timed out",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "curl could not complete within the bounded timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/apple-watch-does-not-diagnose-stress",
+      "status": null,
+      "error": "curl transport diagnostic failed or timed out",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "curl could not complete within the bounded timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/for/professional-women",
+      "finalUrl": "https://stressguru.ai/for/professional-women",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Stress relief for professional women with practical steps | StressGuru",
+      "description": "Practical stress relief for professional women. Use 2-minute resets, boundary scripts, and manager checklists. Tips for leaders and caregivers, plus when to seek extra.",
+      "canonical": "https://stressguru.ai/for/professional-women",
+      "h1s": [
+        "Stress relief for professional women"
+      ],
+      "textCharacters": 7361,
+      "textHash": "795711bd513f1d8bf0b8957af53edc5f06b534b376d5f8a01f0e0626d6714cb5",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/for/high-achievers",
+        "/for/introverts",
+        "/stress-relief",
+        "/burnout-prevention",
+        "/gurus/stress",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/burnout-prevention/talk-to-manager-about-workload",
+      "finalUrl": "https://stressguru.ai/burnout-prevention/talk-to-manager-about-workload",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "How to Talk to My Manager About Workload Effectively | StressGuru",
+      "description": "A short, practical approach to ask your manager for clearer priorities, support, or adjustments. Includes scripts and decision steps you can use today.",
+      "canonical": "https://stressguru.ai/burnout-prevention/talk-to-manager-about-workload",
+      "h1s": [
+        "How to talk to my manager about workload"
+      ],
+      "textCharacters": 5061,
+      "textHash": "a2584fa3f158acf5202c1f0bffdf9566a460e57f98aaa1521d12ec107c8fd505",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/burnout-prevention",
+        "/burnout-prevention/recover-after-overwhelming-week",
+        "/burnout-prevention/burnout-and-sleep",
+        "/stress-relief",
+        "/sleep-better",
+        "/gurus/stress",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/anxiety-support/high-functioning-anxiety-at-work",
+      "finalUrl": "https://stressguru.ai/anxiety-support/high-functioning-anxiety-at-work",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "High-Functioning Anxiety at Work: Signs and Support | StressGuru",
+      "description": "Learn how to spot high-functioning anxiety at work, set boundaries, and ask for support. Get quick steps, scripts, and when to seek care. Evidence-based tips.",
+      "canonical": "https://stressguru.ai/anxiety-support/high-functioning-anxiety-at-work",
+      "h1s": [
+        "High-functioning anxiety at work: what helps"
+      ],
+      "textCharacters": 7533,
+      "textHash": "39bac64164d86f342ad29fd3394c92c224f3e354e2ce8cdd3ea0d43e64e2a26d",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/anxiety-support",
+        "/anxiety-support/layoff-anxiety",
+        "/anxiety-support/phone-anxiety",
+        "/anxiety-support/impostor-feelings-after-promotion",
+        "/anxiety-support/anxiety-and-procrastination",
+        "/calm-and-mindfulness",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/anxiety-support/layoff-anxiety",
+      "finalUrl": "https://stressguru.ai/anxiety-support/layoff-anxiety",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Layoff Anxiety: How Do I Cope and Plan Ahead | StressGuru",
+      "description": "Practical steps to manage layoff anxiety: stabilize sleep, focus on priorities, and make short plans. Guidance for when to seek help and how to talk about stress.",
+      "canonical": "https://stressguru.ai/anxiety-support/layoff-anxiety",
+      "h1s": [
+        "Layoff anxiety: how do I cope"
+      ],
+      "textCharacters": 4512,
+      "textHash": "d13caf5b34fd0177465b299b03b750c5100fafdca39fb889cb8de74bdf1ea0dd",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/anxiety-support",
+        "/anxiety-support/impostor-feelings-after-promotion",
+        "/anxiety-support/high-functioning-anxiety-at-work",
+        "/anxiety-support/phone-anxiety",
+        "/calm-and-mindfulness",
+        "/sleep-better",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "checked": 10,
+    "http200": 8,
+    "failures": 2
+  }
+}

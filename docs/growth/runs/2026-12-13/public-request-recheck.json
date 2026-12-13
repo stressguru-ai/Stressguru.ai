@@ -1,0 +1,211 @@
+{
+  "origin": "https://stressguru.ai",
+  "observedAt": "2026-12-13T15:15:00.550Z",
+  "javascriptExecuted": false,
+  "methodology": "Initial HTTP HTML only. Request timing is a lab observation, not LCP, INP, CLS or field Core Web Vitals.",
+  "routes": [
+    {
+      "url": "https://stressguru.ai/relationship-stress/loneliness-and-stress",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/stress-and-gut-health",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/stress-and-sleep-science",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/what-is-resilience",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/stress-and-3am-waking",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/learn/apple-watch-does-not-diagnose-stress",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/for/professional-women",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/burnout-prevention/talk-to-manager-about-workload",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/anxiety-support/high-functioning-anxiety-at-work",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/anxiety-support/layoff-anxiety",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "issues": [
+        {
+          "code": "request-failed",
+          "priority": "high",
+          "evidence": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "url": "https://stressguru.ai/relationship-stress/mental-load",
+      "finalUrl": "https://stressguru.ai/relationship-stress/mental-load",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "What Is Mental Load and Why Am I So Exhausted? | StressGuru",
+      "description": "Understand mental load, why it drains your energy, and how to lighten it fast. Get clear scripts, a simple boundary plan, and a 2-minute reset you can use today.",
+      "canonical": "https://stressguru.ai/relationship-stress/mental-load",
+      "h1s": [
+        "Mental load: why you feel exhausted and how to lighten it"
+      ],
+      "textCharacters": 7676,
+      "textHash": "63455fd25e42c23d8142e2a005a17c5b7aa79d850411c40b1be7e9877e069490",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/relationship-stress",
+        "/relationship-stress/loneliness-and-stress",
+        "/relationship-stress/parenting-stress",
+        "/stress-relief",
+        "/calm-and-mindfulness",
+        "/gurus/relationship",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ],
+      "labRequestMs": 18607
+    },
+    {
+      "url": "https://stressguru.ai/sleep-better/perimenopause-sleep-and-work",
+      "finalUrl": "https://stressguru.ai/sleep-better/perimenopause-sleep-and-work",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Perimenopause insomnia and anxiety at work: sleep guide | StressGuru",
+      "description": "Practical steps to ease perimenopause insomnia and anxiety at work, improve sleep, and know when to seek care. Includes a 3-minute reset you can use.",
+      "canonical": "https://stressguru.ai/sleep-better/perimenopause-sleep-and-work",
+      "h1s": [
+        "Perimenopause sleep and work: calm nights, clearer days"
+      ],
+      "textCharacters": 8455,
+      "textHash": "04c96a19445981e11580cab41d63e9e21966dd31fc71f05399b444861099e3a7",
+      "answerFirst": true,
+      "noscriptContent": true,
+      "internalLinks": [
+        "/sleep-better",
+        "/sleep-better/sleep-hygiene-checklist",
+        "/sleep-better/jet-lag-and-stress",
+        "/anxiety-support",
+        "/books/sleep-again",
+        "/gurus/sleep",
+        "/science-and-safety"
+      ],
+      "schemaTypes": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": [
+        {
+          "code": "noscript-snapshot",
+          "priority": "medium",
+          "evidence": "Answer snapshot is in noscript; not complete SSR/hydration parity and needs rendered comparison"
+        }
+      ],
+      "labRequestMs": 15551
+    }
+  ],
+  "duplicateGroups": [],
+  "totals": {
+    "checked": 12,
+    "http200": 2,
+    "failures": 10
+  },
+  "reason": "One bounded targeted recheck of initial request timeouts; original public-expanded.json preserved"
+}

@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-13T15:12:11.934446+00:00",
+  "status": "passed",
+  "commands": [
+    "pnpm check",
+    "pnpm test",
+    "pnpm audit:content",
+    "pnpm build",
+    "node scripts/growth/verify-http.mjs --run-id 2026-12-13"
+  ],
+  "testFiles": 13,
+  "testsPassed": 117,
+  "contentErrors": 0,
+  "contentWarnings": 0,
+  "generatedSnapshots": 228,
+  "localSourceRoutesHttp200": 228,
+  "localHighSeverityFindings": 0,
+  "coreMissingPrivateHttpChecksPassed": 10,
+  "scope": "Existing database-free checks; not AWS deployment or field measurement",
+  "logSha256": "8ab128a393b681b4cc1792c9184c9938d481a2b6c59117c98697207dee184f7f",
+  "buildWarnings": [
+    "Existing JavaScript chunk exceeds 500 kB",
+    "Current pnpm warns that package.json pnpm patchedDependencies and overrides fields are ignored"
+  ],
+  "stagedReleaseGuard": "passed",
+  "stagedScope": "docs/growth audit/tracking records only; root todo, protected records, application files, images, SQL and infrastructure excluded",
+  "intendedFiles": 30
+}

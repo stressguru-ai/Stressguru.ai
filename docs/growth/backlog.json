@@ -287,8 +287,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/public-new-blogs.json",
     "description": "All 12 additional public articles return homepage initial title/canonical. Existing publication fallback keeps pages available after JS, but no current article snapshot exists in the generated package. Review preserving published source content in snapshots or a scoped public renderer; no rewrite or DB edit authorized here.",
-    "lastObservedAt": "2026-12-06",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-06/audit-summary.json"
+    "lastObservedAt": "2026-12-13",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-13/audit-summary.json"
   },
   {
     "id": "new-blog-remote-image-regression",
@@ -304,8 +304,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/representative-live.json",
     "description": "The public API lists 12 remote blog hero URLs. Existing avatars remain local and correct. An approved asset-localization/data update is needed; this run neither rewrites DB image fields nor alters assets.",
-    "lastObservedAt": "2026-12-06",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-06/representative-live.json"
+    "lastObservedAt": "2026-12-13",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-13/representative-live.json"
   },
   {
     "id": "history-measurement-classification",
@@ -336,5 +336,31 @@
     "deliveryVerifiedAt": "2026-11-29T15:10:06.675840+00:00",
     "deliveryVerificationArtifact": "docs/growth/runs/2026-11-29/repository-preflight.json",
     "previousDeliveryBlocker": "fatal: could not read Username for https://github.com: terminal prompts disabled"
+  },
+  {
+    "id": "public-request-timeouts-2026-12-13",
+    "type": "infrastructure-review",
+    "title": "Investigate two repeatedly unavailable public guide requests",
+    "path": "/learn/stress-and-3am-waking",
+    "status": "observed-needs-diagnosis",
+    "requiresApproval": true,
+    "risks": [
+      "infrastructure"
+    ],
+    "evidenceObserved": true,
+    "evidenceScore": 100,
+    "impact": 80,
+    "effort": 30,
+    "freshness": 100,
+    "evidenceSource": "docs/growth/runs/2026-12-13/public-transport-diagnostic.json",
+    "description": "Two requests timed out in both Node recheck and curl diagnostic. No server status or root cause was established; ten initial timeouts recovered. Both routes pass the database-free local build check. Coordinate external diagnosis before selecting any infrastructure or source change.",
+    "affectedPaths": [
+      "/learn/stress-and-3am-waking",
+      "/learn/apple-watch-does-not-diagnose-stress"
+    ],
+    "lastObservedAt": "2026-12-13",
+    "metrics": null,
+    "demand": null,
+    "expectedMetric": "Consistent public HTTP responses and verified cause; no growth outcome inferred"
   }
 ]

@@ -1,0 +1,105 @@
+{
+  "runId": "2026-12-13",
+  "updatedAt": "2026-12-13T15:17:56.333614+00:00",
+  "stage": "validated-delivery-pending",
+  "repositoryScope": "Derived from checked-in sitemap, route source, generated guide/blog JSON, and local image files. This is not live AWS, deployment, crawl, analytics, or database evidence.",
+  "counts": {
+    "publicRoutes": 228,
+    "guides": 160,
+    "publishedBlogPackage": 43,
+    "localImages": 54
+  },
+  "audit": {
+    "artifact": "docs/growth/runs/2026-12-13/public-expanded.json",
+    "totals": {
+      "checked": 240,
+      "http200": 228,
+      "failures": 12
+    },
+    "javascriptExecuted": false
+  },
+  "liveBlogCoverage": {
+    "status": "observed",
+    "sourceRouteCount": 228,
+    "discoveredPublishedBlogs": 55,
+    "publicBlogsMissingFromSource": [
+      "/blogs/decision-fatigue-at-work-a-10-minute-reset-for-too-many-choices-muflyb67",
+      "/blogs/how-to-get-out-of-freeze-mode-when-overwhelmed-mvqrghw0",
+      "/blogs/how-to-stop-being-irritable-after-work-mvjmjobv",
+      "/blogs/how-to-stop-crying-at-work-a-private-5-minute-reset-muply6iz",
+      "/blogs/how-to-stop-doomscrolling-at-night-a-10-minute-reset-that-protects-your-sleep-mucr4mie",
+      "/blogs/how-to-stop-email-anxiety-before-it-steals-your-evening-mv6rced4",
+      "/blogs/how-to-stop-feeling-behind-all-the-time-mv9m5bhm",
+      "/blogs/how-to-stop-feeling-overstimulated-mvgria2j",
+      "/blogs/how-to-stop-people-pleasing-at-work-mvtmcgwd",
+      "/blogs/how-to-stop-replaying-a-conversation-in-your-head-muzlzvhm",
+      "/blogs/how-to-stop-the-sunday-scaries-before-monday-muwr6xvn",
+      "/blogs/how-to-take-a-mental-health-day-without-feeling-guilty-mumr2yik"
+    ],
+    "reason": null,
+    "artifact": "docs/growth/runs/2026-12-13/public-blog-discovery.json"
+  },
+  "metricsStatus": "unavailable",
+  "aiBenchmarkStatus": "untested",
+  "github": {
+    "status": "delivery-pending",
+    "repository": "stressguru-ai/Stressguru.ai",
+    "branch": "main",
+    "sha": null,
+    "failedStage": null
+  },
+  "schedule": "enabled",
+  "nextStage": "Commit only validated audit records, deliver to actual GitHub main, verify remote payload and ship delivery receipt",
+  "applicationSourceChanged": false,
+  "implementedChanges": [],
+  "recordChanges": [
+    "Fresh public and local HTTP audits, independent source review and six official competitor observations",
+    "Preserve initial timeouts and record one targeted public-only recheck",
+    "Refresh unresolved blog observations and experiment evidence without inventing measurements",
+    "Update this timer execution in local tracking only",
+    "Track two recurring public request timeouts as an approval-gated diagnosis opportunity"
+  ],
+  "auditSummaryArtifact": "docs/growth/runs/2026-12-13/audit-summary.json",
+  "validation": {
+    "checkedAt": "2026-12-13T15:12:11.934446+00:00",
+    "status": "passed",
+    "commands": [
+      "pnpm check",
+      "pnpm test",
+      "pnpm audit:content",
+      "pnpm build",
+      "node scripts/growth/verify-http.mjs --run-id 2026-12-13"
+    ],
+    "testFiles": 13,
+    "testsPassed": 117,
+    "contentErrors": 0,
+    "contentWarnings": 0,
+    "generatedSnapshots": 228,
+    "localSourceRoutesHttp200": 228,
+    "localHighSeverityFindings": 0,
+    "coreMissingPrivateHttpChecksPassed": 10,
+    "scope": "Existing database-free checks; not AWS deployment or field measurement",
+    "logSha256": "8ab128a393b681b4cc1792c9184c9938d481a2b6c59117c98697207dee184f7f",
+    "buildWarnings": [
+      "Existing JavaScript chunk exceeds 500 kB",
+      "Current pnpm warns that package.json pnpm patchedDependencies and overrides fields are ignored"
+    ],
+    "stagedReleaseGuard": "passed",
+    "stagedScope": "docs/growth audit/tracking records only; root todo, protected records, application files, images, SQL and infrastructure excluded",
+    "intendedFiles": 30
+  },
+  "report": "docs/growth/reports/2026-12-13.md",
+  "databaseAccessed": false,
+  "deploymentPerformed": false,
+  "automationModified": false,
+  "rootTodoUnchanged": true,
+  "latestPublicObservationTotals": {
+    "checked": 240,
+    "http200": 238,
+    "failures": 2
+  },
+  "publicUnavailabilityObserved": [
+    "https://stressguru.ai/learn/stress-and-3am-waking",
+    "https://stressguru.ai/learn/apple-watch-does-not-diagnose-stress"
+  ]
+}

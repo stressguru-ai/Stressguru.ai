@@ -1,0 +1,76 @@
+{
+  "observedAt": "2026-12-13T15:04:42.803776+00:00",
+  "inspection": "Read-only current session connector configuration and analytics environment key presence; no values exposed",
+  "visibleRelevantConnectors": [
+    {
+      "name": "Ahrefs",
+      "enabled": false
+    },
+    {
+      "name": "Ahrefs API",
+      "enabled": false
+    },
+    {
+      "name": "DataForSEO",
+      "enabled": false
+    },
+    {
+      "name": "Google Ads",
+      "enabled": false
+    },
+    {
+      "name": "Google Calendar",
+      "enabled": false
+    },
+    {
+      "name": "Google Gemini",
+      "enabled": false
+    },
+    {
+      "name": "Google Maps",
+      "enabled": false
+    },
+    {
+      "name": "Google Workspace",
+      "enabled": false
+    },
+    {
+      "name": "Peec AI",
+      "enabled": false
+    },
+    {
+      "name": "Perplexity",
+      "enabled": false
+    },
+    {
+      "name": "Semrush",
+      "enabled": false
+    },
+    {
+      "name": "Similarweb",
+      "enabled": false
+    },
+    {
+      "name": "Similarweb API",
+      "enabled": false
+    },
+    {
+      "name": "Ubersuggest",
+      "enabled": false
+    }
+  ],
+  "manusProjectAnalyticsEnabled": true,
+  "authorizedGscPropertyObserved": false,
+  "authorizedGa4PropertyObserved": false,
+  "authorizedBingPropertyObserved": false,
+  "appStoreAttributionObserved": false,
+  "keywordDemand": "unavailable",
+  "trafficRankingsInstallsConversions": "unavailable",
+  "fieldCoreWebVitals": "unavailable",
+  "fixedAiBenchmarkPrompts": 25,
+  "actualEngineObservations": 0,
+  "aiBenchmarkStatus": "untested",
+  "reason": "No authorized search/conversion/attribution property observations or actual engine benchmark responses established. Project analytics and environment-key presence alone do not establish measurement of the AWS site.",
+  "connectionsEnabledDuringRun": false,
+  "databaseAccessed": false
+}
