@@ -1,0 +1,583 @@
+{
+  "routes": [
+    {
+      "path": "/"
+    },
+    {
+      "path": "/about"
+    },
+    {
+      "path": "/accessibility"
+    },
+    {
+      "path": "/admin"
+    },
+    {
+      "path": "/admin/blogs"
+    },
+    {
+      "path": "/admin/blogs/:id"
+    },
+    {
+      "path": "/admin/blogs/new"
+    },
+    {
+      "path": "/admin/gurus"
+    },
+    {
+      "path": "/admin/leads"
+    },
+    {
+      "path": "/admin/login"
+    },
+    {
+      "path": "/anxiety-support"
+    },
+    {
+      "path": "/anxiety-support/anxiety-and-procrastination"
+    },
+    {
+      "path": "/anxiety-support/grounding-when-panicky"
+    },
+    {
+      "path": "/anxiety-support/health-anxiety"
+    },
+    {
+      "path": "/anxiety-support/high-functioning-anxiety-at-work"
+    },
+    {
+      "path": "/anxiety-support/impostor-feelings-after-promotion"
+    },
+    {
+      "path": "/anxiety-support/layoff-anxiety"
+    },
+    {
+      "path": "/anxiety-support/morning-worry"
+    },
+    {
+      "path": "/anxiety-support/overthinking-conversations"
+    },
+    {
+      "path": "/anxiety-support/phone-anxiety"
+    },
+    {
+      "path": "/anxiety-support/presentation-nerves"
+    },
+    {
+      "path": "/anxiety-support/racing-thoughts-at-night"
+    },
+    {
+      "path": "/anxiety-support/social-anxiety-at-work"
+    },
+    {
+      "path": "/anxiety-support/stop-overthinking"
+    },
+    {
+      "path": "/anxiety-support/sunday-scaries"
+    },
+    {
+      "path": "/anxiety-support/worry-spiral"
+    },
+    {
+      "path": "/app"
+    },
+    {
+      "path": "/blogs"
+    },
+    {
+      "path": "/blogs/:slug"
+    },
+    {
+      "path": "/books"
+    },
+    {
+      "path": "/books/sleep-again"
+    },
+    {
+      "path": "/burnout-prevention"
+    },
+    {
+      "path": "/burnout-prevention/burnout-and-sleep"
+    },
+    {
+      "path": "/burnout-prevention/burnout-vs-stress"
+    },
+    {
+      "path": "/burnout-prevention/early-warning-signs"
+    },
+    {
+      "path": "/burnout-prevention/emotional-exhaustion"
+    },
+    {
+      "path": "/burnout-prevention/high-functioning-burnout"
+    },
+    {
+      "path": "/burnout-prevention/recover-after-overwhelming-week"
+    },
+    {
+      "path": "/burnout-prevention/silent-burnout"
+    },
+    {
+      "path": "/burnout-prevention/talk-to-manager-about-workload"
+    },
+    {
+      "path": "/burnout-prevention/working-women"
+    },
+    {
+      "path": "/calm-and-mindfulness"
+    },
+    {
+      "path": "/calm-and-mindfulness/body-scan-for-stress"
+    },
+    {
+      "path": "/calm-and-mindfulness/box-breathing"
+    },
+    {
+      "path": "/calm-and-mindfulness/digital-detox-for-stress"
+    },
+    {
+      "path": "/calm-and-mindfulness/grounding-5-4-3-2-1"
+    },
+    {
+      "path": "/calm-and-mindfulness/how-to-calm-down-quickly"
+    },
+    {
+      "path": "/calm-and-mindfulness/mindfulness-for-beginners"
+    },
+    {
+      "path": "/calm-and-mindfulness/overstimulation-recovery"
+    },
+    {
+      "path": "/calm-and-mindfulness/progressive-muscle-relaxation"
+    },
+    {
+      "path": "/compare/ai-wellness-apps-vs-therapy"
+    },
+    {
+      "path": "/compare/best-stress-relief-apps"
+    },
+    {
+      "path": "/compare/free-vs-paid-stress-apps"
+    },
+    {
+      "path": "/compare/stress-apps-for-apple-watch"
+    },
+    {
+      "path": "/compare/stressguru-vs-betterhelp"
+    },
+    {
+      "path": "/compare/stressguru-vs-calm"
+    },
+    {
+      "path": "/compare/stressguru-vs-headspace"
+    },
+    {
+      "path": "/compare/stressguru-vs-woebot"
+    },
+    {
+      "path": "/contact"
+    },
+    {
+      "path": "/editorial-policy"
+    },
+    {
+      "path": "/exercises/2-minute-stress-reset"
+    },
+    {
+      "path": "/exercises/cognitive-defusion"
+    },
+    {
+      "path": "/exercises/cold-water-face-technique"
+    },
+    {
+      "path": "/exercises/desk-stretch-for-tension"
+    },
+    {
+      "path": "/exercises/evening-wind-down"
+    },
+    {
+      "path": "/exercises/morning-calm-routine"
+    },
+    {
+      "path": "/exercises/nervous-system-reset"
+    },
+    {
+      "path": "/exercises/physiological-sigh"
+    },
+    {
+      "path": "/exercises/self-compassion-break"
+    },
+    {
+      "path": "/exercises/sleep-body-scan"
+    },
+    {
+      "path": "/exercises/walking-meditation"
+    },
+    {
+      "path": "/exercises/worry-time-technique"
+    },
+    {
+      "path": "/for/caregivers"
+    },
+    {
+      "path": "/for/college-students"
+    },
+    {
+      "path": "/for/entrepreneurs"
+    },
+    {
+      "path": "/for/healthcare-workers"
+    },
+    {
+      "path": "/for/high-achievers"
+    },
+    {
+      "path": "/for/introverts"
+    },
+    {
+      "path": "/for/new-parents"
+    },
+    {
+      "path": "/for/people-with-adhd"
+    },
+    {
+      "path": "/for/professional-women"
+    },
+    {
+      "path": "/for/remote-workers"
+    },
+    {
+      "path": "/for/shift-workers"
+    },
+    {
+      "path": "/for/teachers"
+    },
+    {
+      "path": "/for/working-moms"
+    },
+    {
+      "path": "/gurus"
+    },
+    {
+      "path": "/gurus/anxiety"
+    },
+    {
+      "path": "/gurus/calm"
+    },
+    {
+      "path": "/gurus/happiness"
+    },
+    {
+      "path": "/gurus/motivation"
+    },
+    {
+      "path": "/gurus/relationship"
+    },
+    {
+      "path": "/gurus/sleep"
+    },
+    {
+      "path": "/gurus/spiritual"
+    },
+    {
+      "path": "/gurus/stress"
+    },
+    {
+      "path": "/how-it-works"
+    },
+    {
+      "path": "/learn/allostatic-load"
+    },
+    {
+      "path": "/learn/apple-watch-does-not-diagnose-stress"
+    },
+    {
+      "path": "/learn/cbt-for-stress"
+    },
+    {
+      "path": "/learn/chronic-stress-effects"
+    },
+    {
+      "path": "/learn/cortisol-and-stress"
+    },
+    {
+      "path": "/learn/eustress-good-stress"
+    },
+    {
+      "path": "/learn/fight-or-flight-response"
+    },
+    {
+      "path": "/learn/mindfulness-based-stress-reduction"
+    },
+    {
+      "path": "/learn/myths-about-burnout"
+    },
+    {
+      "path": "/learn/myths-about-meditation"
+    },
+    {
+      "path": "/learn/myths-about-stress"
+    },
+    {
+      "path": "/learn/nervous-system-regulation"
+    },
+    {
+      "path": "/learn/polyvagal-theory-simple"
+    },
+    {
+      "path": "/learn/seasonal-stress-patterns"
+    },
+    {
+      "path": "/learn/stress-and-3am-waking"
+    },
+    {
+      "path": "/learn/stress-and-aging"
+    },
+    {
+      "path": "/learn/stress-and-creativity"
+    },
+    {
+      "path": "/learn/stress-and-digestion"
+    },
+    {
+      "path": "/learn/stress-and-gut-health"
+    },
+    {
+      "path": "/learn/stress-and-headaches"
+    },
+    {
+      "path": "/learn/stress-and-immune-system"
+    },
+    {
+      "path": "/learn/stress-and-memory"
+    },
+    {
+      "path": "/learn/stress-and-relationships"
+    },
+    {
+      "path": "/learn/stress-and-skin"
+    },
+    {
+      "path": "/learn/stress-and-sleep-science"
+    },
+    {
+      "path": "/learn/stress-and-weight"
+    },
+    {
+      "path": "/learn/stress-hormones-explained"
+    },
+    {
+      "path": "/learn/stress-vs-anxiety"
+    },
+    {
+      "path": "/learn/vagus-nerve-and-stress"
+    },
+    {
+      "path": "/learn/what-is-burnout"
+    },
+    {
+      "path": "/learn/what-is-hrv"
+    },
+    {
+      "path": "/learn/what-is-resilience"
+    },
+    {
+      "path": "/learn/what-is-stress"
+    },
+    {
+      "path": "/learn/window-of-tolerance"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness/existential-stress"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness/finding-purpose-after-burnout"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness/gratitude-practice"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness/journaling-for-stress"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness/nature-and-stress-relief"
+    },
+    {
+      "path": "/meaning-and-spiritual-wellness/values-and-stress"
+    },
+    {
+      "path": "/motivation-and-energy"
+    },
+    {
+      "path": "/motivation-and-energy/afternoon-energy-crash"
+    },
+    {
+      "path": "/motivation-and-energy/discipline-vs-motivation"
+    },
+    {
+      "path": "/motivation-and-energy/getting-started-when-overwhelmed"
+    },
+    {
+      "path": "/motivation-and-energy/low-energy-and-stress"
+    },
+    {
+      "path": "/motivation-and-energy/motivation-after-failure"
+    },
+    {
+      "path": "/motivation-and-energy/no-motivation-to-do-anything"
+    },
+    {
+      "path": "/plans"
+    },
+    {
+      "path": "/privacy-policy"
+    },
+    {
+      "path": "/quiz"
+    },
+    {
+      "path": "/relationship-stress"
+    },
+    {
+      "path": "/relationship-stress/arguing-more-than-usual"
+    },
+    {
+      "path": "/relationship-stress/emotional-withdrawal"
+    },
+    {
+      "path": "/relationship-stress/loneliness-and-stress"
+    },
+    {
+      "path": "/relationship-stress/mental-load"
+    },
+    {
+      "path": "/relationship-stress/parenting-stress"
+    },
+    {
+      "path": "/relationship-stress/setting-boundaries-at-work"
+    },
+    {
+      "path": "/relationship-stress/stress-ruining-relationship"
+    },
+    {
+      "path": "/science-and-safety"
+    },
+    {
+      "path": "/sleep-better"
+    },
+    {
+      "path": "/sleep-better/cant-sleep-because-of-stress"
+    },
+    {
+      "path": "/sleep-better/jet-lag-and-stress"
+    },
+    {
+      "path": "/sleep-better/melatonin-vs-sleep-habits"
+    },
+    {
+      "path": "/sleep-better/partner-snoring-stress"
+    },
+    {
+      "path": "/sleep-better/perimenopause-sleep-and-work"
+    },
+    {
+      "path": "/sleep-better/revenge-bedtime-procrastination"
+    },
+    {
+      "path": "/sleep-better/sleep-after-night-shift"
+    },
+    {
+      "path": "/sleep-better/sleep-again-for-overthinkers"
+    },
+    {
+      "path": "/sleep-better/sleep-and-stress-cycle"
+    },
+    {
+      "path": "/sleep-better/sleep-anxiety"
+    },
+    {
+      "path": "/sleep-better/sleep-hygiene-checklist"
+    },
+    {
+      "path": "/sleep-better/tired-but-wired"
+    },
+    {
+      "path": "/sleep-better/waking-at-3am"
+    },
+    {
+      "path": "/sleep-better/wind-down-routine"
+    },
+    {
+      "path": "/stress-profile"
+    },
+    {
+      "path": "/stress-relief"
+    },
+    {
+      "path": "/stress-relief/cant-switch-off-after-work"
+    },
+    {
+      "path": "/stress-relief/feeling-overwhelmed"
+    },
+    {
+      "path": "/stress-relief/financial-stress"
+    },
+    {
+      "path": "/stress-relief/holiday-stress"
+    },
+    {
+      "path": "/stress-relief/moving-house-stress"
+    },
+    {
+      "path": "/stress-relief/recover-after-hard-day"
+    },
+    {
+      "path": "/stress-relief/stress-and-brain-fog"
+    },
+    {
+      "path": "/stress-relief/stress-and-irritability"
+    },
+    {
+      "path": "/stress-relief/stress-and-muscle-tension"
+    },
+    {
+      "path": "/stress-relief/stress-at-work"
+    },
+    {
+      "path": "/stress-relief/stress-before-big-meeting"
+    },
+    {
+      "path": "/stress-relief/stressed-all-the-time"
+    },
+    {
+      "path": "/stress-relief/women-leaders"
+    },
+    {
+      "path": "/terms-and-conditions"
+    },
+    {
+      "path": "/wearables/apple-watch-heart-rate-stress"
+    },
+    {
+      "path": "/wearables/apple-watch-hrv-explained"
+    },
+    {
+      "path": "/wearables/apple-watch-privacy"
+    },
+    {
+      "path": "/wearables/apple-watch-sleep-tracking"
+    },
+    {
+      "path": "/wearables/apple-watch-stress-app"
+    },
+    {
+      "path": "/wearables/stressguru-vs-apple-health"
+    },
+    {
+      "path": "/wearables/wearable-stress-limits"
+    }
+  ]
+}
