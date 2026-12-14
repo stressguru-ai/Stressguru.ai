@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-12-14",
+  "currency": "USD",
+  "referenceSessionCents": 1500,
+  "additionalSessionCents": 1299,
+  "freePlan": {
+    "name": "Relief",
+    "introductorySessions": 1,
+    "sessionMinutes": 15
+  },
+  "paidSessionMinutes": 30,
+  "paidPlans": [
+    {
+      "id": "essential",
+      "name": "Essential",
+      "sessionsPerMonth": 2,
+      "monthlyCents": 1999,
+      "annualCents": 19999,
+      "mostPopular": false
+    },
+    {
+      "id": "prevention",
+      "name": "Prevention",
+      "sessionsPerMonth": 5,
+      "monthlyCents": 4999,
+      "annualCents": 49999,
+      "mostPopular": true
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "sessionsPerMonth": 20,
+      "monthlyCents": 19999,
+      "annualCents": 199999,
+      "mostPopular": false
+    }
+  ]
+}

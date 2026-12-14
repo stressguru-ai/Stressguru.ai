@@ -13,8 +13,9 @@ describe("static SEO generation repeatability", () => {
   const generate = () => execFileSync(process.execPath, [path.join(fixture, "scripts/generate-static-seo.js")], { cwd: fixture, encoding: "utf8", stdio: "pipe" });
   beforeEach(async () => {
     fixture = await fs.mkdtemp(path.join(os.tmpdir(), "stressguru-seo-repeatability-"));
-    for (const directory of ["scripts", "client/src/data", "docs/seo", "dist/public"]) await fs.mkdir(path.join(fixture, directory), { recursive: true });
+    for (const directory of ["scripts", "shared", "client/src/data", "docs/seo", "dist/public"]) await fs.mkdir(path.join(fixture, directory), { recursive: true });
     await fs.copyFile(path.join(repositoryRoot, "scripts/generate-static-seo.js"), path.join(fixture, "scripts/generate-static-seo.js"));
+    await fs.copyFile(path.join(repositoryRoot, "shared/plan-pricing.json"), path.join(fixture, "shared/plan-pricing.json"));
     await fs.writeFile(path.join(fixture, "package.json"), '{"type":"module"}\n');
     await fs.writeFile(path.join(fixture, "client/src/data/contentPages.generated.json"), "[]\n");
     await fs.writeFile(path.join(fixture, "docs/seo/blogs.generated.json"), "[]\n");
@@ -45,6 +46,18 @@ describe("static SEO generation repeatability", () => {
     expect(book).toContain("<title>Sleep Again: A 21-Day Workbook for Racing Thoughts | StressGuru</title>");
     const app = await fs.readFile(path.join(fixture, "dist/public/app.html"), "utf8");
     expect(app).not.toContain("StressGuru | StressGuru");
+  });
+
+  it("includes current plan names and clearly separated dollar savings in crawlable pricing", async () => {
+    generate();
+    const plans = await fs.readFile(path.join(fixture, "dist/public/plans.html"), "utf8");
+    for (const text of ["Relief", "Essential", "Prevention", "Premium", "$19.99", "$199.99", "$49.99", "$499.99", "$1,999.99", "$10.01", "$25.01", "$100.01", "$160.01", "$400.01", "$1,600.01", "$39.89", "$99.89", "$399.89", "$15.00", "$12.99", "$2.01", "calculation only", "Relief does not sell single sessions", "sessions are supplied monthly"])
+      expect(plans).toContain(text);
+    expect(plans).not.toMatch(/\b(?:Reset|Balance|Thrive)\b|two months free|Save 12%/i);
+    expect(plans).toContain('href="https://stressguru.ai/plans"');
+    expect(plans).toContain('"dateModified":"2026-12-14"');
+    expect(plans.match(/<h1\b/g)).toHaveLength(1);
+    expect(plans).toContain("Keep a Pause in Your Budget.");
   });
 
   it("refreshes original asset hashes after a fresh Vite template replaces index", async () => {

@@ -167,7 +167,7 @@ export default function AppPage() {
           <ScrollReveal width="100%">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Choose the Session Pace That Fits Your Month</h2>
             <p className="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
-              Begin with free Relief. Reset includes two sessions a month, Balance includes five, and Thrive includes 20. Annual plans include two months free.
+              Begin with free Relief. Essential includes two 30-minute sessions a month, Prevention includes five, and Premium includes 20. Annual billing saves $39.89, $99.89, and $399.89 respectively compared with 12 monthly payments. See the Plans page for monthly and annual savings against the $15 session reference.
             </p>
             <Link href="/plans">
               <Button className="rounded-full px-10 py-6 text-lg bg-[#7BDDE5] hover:bg-[#5BC8D1] text-slate-900 font-bold shadow-lg">

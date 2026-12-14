@@ -40,12 +40,15 @@ StressGuru is designed for professional women ages 30 to 55 in the United States
 
 ## Pricing Plans
 
-- Relief: Free
-- Reset: 2 sessions per month at $19.99 monthly or $199.99 yearly
-- Balance: 5 sessions per month at $49.99 monthly or $499.99 yearly. Most Popular.
-- Thrive: 20 sessions per month at $199.99 monthly or $1,999.99 yearly
-- Extra sessions: $12.99 each
-- Yearly plans include two months free.
+- Relief: Free, with one introductory 15-minute Guru session and unlimited Anxiety Guru access. It does not sell single sessions or offer paid add-ons. The $15 session reference below is for calculation only.
+- Essential: 2 30-minute sessions per month at $19.99 monthly or $199.99 yearly
+- Prevention: 5 30-minute sessions per month at $49.99 monthly or $499.99 yearly. Most Popular.
+- Premium: 20 30-minute sessions per month at $199.99 monthly or $1,999.99 yearly
+- Monthly savings versus the $15-per-session reference when all included sessions are used: Essential $10.01, Prevention $25.01, Premium $100.01.
+- Annual savings versus the $15-per-session reference, based on 2, 5, or 20 sessions per month for 12 months: Essential $160.01, Prevention $400.01, Premium $1,600.01.
+- Separate annual-billing savings versus 12 monthly subscription payments: Essential $39.89, Prevention $99.89, Premium $399.89.
+- Extra sessions with any paid plan: $12.99 each, which is $2.01 below the $15 reference.
+- Per-session averages are approximately $10.00 on monthly billing or $8.33 on annual billing when all included sessions are used. Annual plans are billed in full once yearly, with sessions supplied monthly. Add-ons are excluded. Reference savings and annual-billing savings must not be added together.
 
 ## Book
 
@@ -86,4 +89,4 @@ StressGuru supports everyday wellness choices. It cannot diagnose, treat, or cur
 
 ## Last Updated
 
-September 19, 2026
+December 14, 2026

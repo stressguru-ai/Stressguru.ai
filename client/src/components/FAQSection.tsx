@@ -37,17 +37,27 @@ const faqs: FAQ[] = [
   {
     category: "Plans & Pricing",
     question: "What is included in the Relief plan?",
-    answer: "Relief is the free StressGuru plan. It gives you a no-cost way to explore the app before choosing a paid plan. Review the current in-app plan details when you sign up."
+    answer: "Relief is free, with one introductory 15-minute Guru session and unlimited Anxiety Guru access. It does not sell single sessions or offer paid extra sessions. The $15 session reference used in savings calculations is not a Relief purchase option."
   },
   {
     category: "Plans & Pricing",
     question: "What paid plans does StressGuru offer and how much do they cost?",
-    answer: "Reset includes 2 sessions each month for $19.99 monthly or $199.99 yearly. Balance, marked Most Popular, includes 5 sessions each month for $49.99 monthly or $499.99 yearly. Thrive includes 20 sessions each month for $199.99 monthly or $1,999.99 yearly. Each annual plan equals two months free."
+    answer: "Essential includes 2 30-minute sessions each month for $19.99 monthly or $199.99 yearly. Prevention, marked Most Popular, includes 5 30-minute sessions each month for $49.99 monthly or $499.99 yearly. Premium includes 20 30-minute sessions each month for $199.99 monthly or $1,999.99 yearly."
+  },
+  {
+    category: "Plans & Pricing",
+    question: "How much do I save on monthly and annual subscriptions?",
+    answer: "Against the $15/session calculation reference, Essential saves $10.01 per month on monthly billing or $160.01 per year on annual billing. Prevention saves $25.01 per month or $400.01 per year. Premium saves $100.01 per month or $1,600.01 per year. This comparison assumes all included sessions are used. Separately, annual billing costs $39.89, $99.89 and $399.89 less than 12 monthly payments for Essential, Prevention and Premium respectively. These are different comparisons, so do not add their savings together. The $15 figure is for calculation only, not a session sold with Relief."
+  },
+  {
+    category: "Plans & Pricing",
+    question: "What is the cost per included session?",
+    answer: "For all three paid plans, the included-session average rounds to $10.00 with monthly billing or $8.33 with annual billing. These averages assume you use every included session and exclude add-ons. Annual plans are billed in full once a year, with sessions supplied monthly. Monthly-equivalent prices are averages, not monthly installment charges."
   },
   {
     category: "Plans & Pricing",
     question: "Can I buy additional sessions beyond my monthly allowance?",
-    answer: "Yes. Extra sessions cost $12.99 each. Choose the plan that fits how often you want to use the app, then add a session when you need one."
+    answer: "Yes. With any paid plan, extra sessions cost $12.99 each, which is $2.01 below the $15 one-time session reference. Choose the plan that fits how often you want to use the app, then add a session when you need one. The $15 figure is for comparison only, not a session sold with Relief."
   },
   {
     category: "Plans & Pricing",
@@ -67,7 +77,7 @@ const faqs: FAQ[] = [
   {
     category: "The Gurus",
     question: "How does the Relief plan work?",
-    answer: "Relief is free. It is a low-pressure way to explore StressGuru and decide whether a paid session plan fits your needs. Check the current in-app plan details for what is available."
+    answer: "Try one introductory 15-minute Guru session and use unlimited Anxiety Guru access on free Relief. If you want a monthly Guru session allowance, compare Essential, Prevention and Premium. Extra sessions are available only with paid plans."
   },
   {
     category: "How It Works",
@@ -107,7 +117,7 @@ const faqs: FAQ[] = [
   {
     category: "Comparisons",
     question: "How does StressGuru compare to traditional therapy in terms of cost?",
-    answer: "StressGuru publishes its own wellness-session pricing: Reset is $19.99 monthly or $199.99 yearly for 2 sessions each month; Balance is $49.99 monthly or $499.99 yearly for 5; Thrive is $199.99 monthly or $1,999.99 yearly for 20. Extra sessions cost $12.99. StressGuru is not therapy or a substitute for professional care."
+    answer: "StressGuru publishes its own wellness-session pricing: Essential is $19.99 monthly or $199.99 yearly for 2 sessions each month; Prevention is $49.99 monthly or $499.99 yearly for 5; Premium is $199.99 monthly or $1,999.99 yearly for 20. Extra sessions cost $12.99. StressGuru is not therapy or a substitute for professional care."
   },
   {
     category: "Conditions & Use Cases",

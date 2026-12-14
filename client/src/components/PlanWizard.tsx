@@ -62,7 +62,7 @@ export default function PlanWizard() {
       <DialogTrigger asChild>
         <Button 
           variant="ghost" 
-          className="text-white bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/30 gap-2 px-4 py-2 rounded-full shadow-sm transition-all duration-300"
+          className="w-full sm:w-auto max-w-full h-auto min-h-9 whitespace-normal text-white bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/30 gap-2 px-4 py-2 rounded-full shadow-sm transition-all duration-300"
           onClick={() => { setStep(0); setScore(0); }}
         >
           <HelpCircleIcon className="w-4 h-4" />
@@ -105,11 +105,11 @@ export default function PlanWizard() {
                 {isProRecommended ? <Sparkles className="w-8 h-8 text-white" /> : <ShieldCheck className="w-8 h-8" />}
               </div>
               <h3 className="text-2xl font-bold text-slate-900 mb-2">
-                A Good Starting Point: {isProRecommended ? "Balance" : "Relief"}
+                A Good Starting Point: {isProRecommended ? "Prevention" : "Relief"}
               </h3>
               <p className="text-slate-600 max-w-xs mx-auto">
-                {isProRecommended 
-                  ? "Balance includes five sessions each month and saved context for the topics you want to revisit."
+                {isProRecommended
+                  ? "Prevention includes five 30-minute sessions each month and saved context for the topics you want to revisit."
                   : "Relief is free, so you can explore StressGuru before choosing a paid session pace."}
               </p>
             </div>
@@ -122,7 +122,7 @@ export default function PlanWizard() {
                   <>
                     <FeatureItem text="Saved context from prior Guru sessions" />
                     <FeatureItem text="Suggested next steps and techniques" />
-                    <FeatureItem text="Five Guru sessions each month" />
+                    <FeatureItem text="Five 30-minute Guru sessions each month" />
                   </>
                 ) : (
                   <>

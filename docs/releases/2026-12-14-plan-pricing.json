@@ -1,0 +1,55 @@
+{
+  "recordType": "manual-user-directed-pricing-validation",
+  "date": "2026-12-14",
+  "deliveryTarget": {
+    "repository": "stressguru-ai/Stressguru.ai",
+    "branch": "main",
+    "awsDeploymentAuthorized": false
+  },
+  "authorization": {
+    "author": "user",
+    "approvedAt": "2026-12-14T19:03:20Z",
+    "request": "make these updates to the website and push changes to github .. can you please fix names of the plans on our website to match what we have in the app .. also calculate monthly savings and annual savings, So it’s clear how many sessions and how much per session",
+    "annualPriceDecision": "Keep existing annual prices and show calculated savings",
+    "referencePriceInstruction": "Our one-time session cost is $15. so everything that is provided monthly has savings and you need to calculate $ amount of savings per month for each subscription and additional sessions cost $12.99 with any paid plan is the discounted plan. then, calculate annual savings per plan in the $ amount not %. also, for you to remember we do not sell 1 session with the free plan. it is only for calc. purposes",
+    "scope": "App-matching plan names, confirmed session clarity, dollar savings, related pricing references, calculations, regression tests and durable implementation/validation records. This is not an autonomous pricing decision."
+  },
+  "planFacts": {
+    "source": "shared/plan-pricing.json",
+    "names": ["Relief", "Essential", "Prevention", "Premium"],
+    "mostPopular": "Prevention",
+    "monthlyReferenceSavingsUsd": [10.01, 25.01, 100.01],
+    "annualReferenceSavingsUsd": [160.01, 400.01, 1600.01],
+    "separateAnnualBillingSavingsUsd": [39.89, 99.89, 399.89],
+    "referenceSessionUsd": 15,
+    "paidAdditionalSessionUsd": 12.99,
+    "additionalSessionReferenceSavingUsd": 2.01,
+    "basis": "Reference savings assume all included sessions are used. Annual reference savings use 12 monthly allowances and the annual subscription price. Annual-versus-monthly billing savings are a separate comparison and must not be added to reference savings.",
+    "relief": "One free introductory 15-minute Guru session and unlimited Anxiety Guru access, as supplied in the app reference. No paid single sessions or paid add-ons on Relief. The $15 reference is for calculation only."
+  },
+  "validation": {
+    "typescript": "passed",
+    "fullTestSuite": {"files": 14, "tests": 136, "result": "passed"},
+    "finalAffectedTestRerun": {"files": 2, "tests": 24, "result": "passed"},
+    "contentAudit": {"errors": 0, "warnings": 0},
+    "productionBuild": {"result": "passed", "staticSnapshots": 228},
+    "databaseFreeHttp": {"checks": 240, "sourceRoutes": 228, "result": "passed", "includes": ["pricing raw HTML for visitor, Googlebot and Facebook", "canonical URLs and JSON-LD parsing", "compiled assets and preserved local images", "unknown route 404", "private admin noindex"]},
+    "responsivePriceDisplays": "Real component render tests cover monthly and yearly amounts in mobile and desktop variants. Text wrapping is scoped to the pricing buttons. Browser viewport interaction was not performed because the session browser is disabled.",
+    "independentReview": "No concrete pricing or entitlement blockers; narrow text-wrapping risks corrected.",
+    "existingBuildNotices": ["pnpm legacy settings warning", "Vite large JavaScript chunk warning"]
+  },
+  "preservation": {
+    "rootTodoSha256": "ef5a4f5f5088009b8c90a0232fe20efd2e41a52f563a5692aa9a3e44b1b060d9",
+    "rootTodoExcluded": true,
+    "localImagesByteIdentical": 54,
+    "homepageAndGuruPagesUnchanged": true,
+    "standingPolicyAndApprovalRegistryUnchanged": true,
+    "databaseAccess": "none",
+    "infrastructureChanges": "none",
+    "deployment": "none",
+    "timerChanges": "none"
+  },
+  "affectedUrls": ["/plans", "/app", "/", "/llms.txt", "/llms-full.txt"],
+  "releaseNote": "This is a pre-delivery validation snapshot, not proof of a push or deployment. Actual delivery must be verified on GitHub main after the normal push.",
+  "reversal": "Revert only the delivered pricing commit through normal Git history, preserving unrelated work and assets. Do not reset or force-push."
+}
