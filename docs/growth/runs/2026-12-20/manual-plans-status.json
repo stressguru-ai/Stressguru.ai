@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-12-20T15:03:09.144500+00:00",
+  "url": "https://stressguru.ai/plans",
+  "httpStatus": "200",
+  "curlExit": 0,
+  "rawBodySha256": "4fccaf6bfe5d31ef179d44ac4673bb54662b409681278d7a15c0ae5831ff13ca",
+  "sourcePlanNames": [
+    "Relief",
+    "Essential",
+    "Prevention",
+    "Premium"
+  ],
+  "sourceStillHasDetailedCalculations": true,
+  "sourceStillHasIncorrectFreeUnlimitedAnxietyWording": true,
+  "latestUserInstructionDate": "2026-12-16",
+  "requestedChange": "Simpler plan layout; remove displayed calculations and retain savings highlights; Relief includes Unlimited Panic support* with wearable pairing/detection explanation instead of unlimited Anxiety Guru access",
+  "implementationStatus": "outstanding; no manual source edits or manual GitHub delivery were completed",
+  "autonomousRunAction": "Preserved separately as pending explicit user-requested work; did not infer additional health detection capabilities or silently mark it complete",
+  "currentRawHtmlContainsNewPlanNames": true,
+  "currentRawHtmlContainsDetailedSavings": true
+}

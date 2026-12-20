@@ -1,0 +1,126 @@
+{
+  "runId": "2026-12-20",
+  "updatedAt": "2026-12-20T15:08:11.169969+00:00",
+  "stage": "validated-delivery-pending",
+  "repositoryScope": "Derived from checked-in sitemap, route source, generated guide/blog JSON, and local image files. This is not live AWS, deployment, crawl, analytics, or database evidence.",
+  "counts": {
+    "publicRoutes": 228,
+    "guides": 160,
+    "publishedBlogPackage": 43,
+    "localImages": 54
+  },
+  "audit": {
+    "artifact": "docs/growth/runs/2026-12-20/public-expanded.json",
+    "totals": {
+      "checked": 240,
+      "http200": 240,
+      "failures": 0
+    },
+    "javascriptExecuted": false
+  },
+  "liveBlogCoverage": {
+    "status": "observed",
+    "sourceRouteCount": 228,
+    "discoveredPublishedBlogs": 55,
+    "publicBlogsMissingFromSource": [
+      "/blogs/decision-fatigue-at-work-a-10-minute-reset-for-too-many-choices-muflyb67",
+      "/blogs/how-to-get-out-of-freeze-mode-when-overwhelmed-mvqrghw0",
+      "/blogs/how-to-stop-being-irritable-after-work-mvjmjobv",
+      "/blogs/how-to-stop-crying-at-work-a-private-5-minute-reset-muply6iz",
+      "/blogs/how-to-stop-doomscrolling-at-night-a-10-minute-reset-that-protects-your-sleep-mucr4mie",
+      "/blogs/how-to-stop-email-anxiety-before-it-steals-your-evening-mv6rced4",
+      "/blogs/how-to-stop-feeling-behind-all-the-time-mv9m5bhm",
+      "/blogs/how-to-stop-feeling-overstimulated-mvgria2j",
+      "/blogs/how-to-stop-people-pleasing-at-work-mvtmcgwd",
+      "/blogs/how-to-stop-replaying-a-conversation-in-your-head-muzlzvhm",
+      "/blogs/how-to-stop-the-sunday-scaries-before-monday-muwr6xvn",
+      "/blogs/how-to-take-a-mental-health-day-without-feeling-guilty-mumr2yik"
+    ],
+    "reason": null,
+    "artifact": "docs/growth/runs/2026-12-20/public-blog-discovery.json"
+  },
+  "metricsStatus": "unavailable",
+  "aiBenchmarkStatus": "untested",
+  "github": {
+    "status": "delivery-pending",
+    "repository": "stressguru-ai/Stressguru.ai",
+    "branch": "main",
+    "sha": null,
+    "failedStage": null,
+    "startingMain": "023ff3c2c775371764a08cf4e2bf6a5a8dcc764c"
+  },
+  "schedule": "enabled",
+  "nextStage": "Deliver validated narrow utility correction and records to GitHub main, then verify and ship receipt; no AWS deployment",
+  "applicationSourceChanged": false,
+  "growthUtilitySourceChanged": true,
+  "implementedChanges": [
+    {
+      "id": "html-numeric-entity-audit-resilience",
+      "files": [
+        "scripts/growth/crawler.mjs",
+        "server/growthCrawler.test.ts"
+      ],
+      "risk": "low",
+      "measurementObserved": false
+    },
+    {
+      "id": "growth-readme-status-correction",
+      "files": [
+        "docs/growth/README.md"
+      ],
+      "risk": "low"
+    }
+  ],
+  "recordChanges": [
+    "Fresh public and local HTTP audits",
+    "Independent technical review and six official competitor refreshes",
+    "Preserved baseline and targeted timeout recheck",
+    "Updated backlog/history/experiment and execution tracking",
+    "Explicitly recorded unfinished December 16 manual Plans request"
+  ],
+  "auditSummaryArtifact": "docs/growth/runs/2026-12-20/audit-summary.json",
+  "validation": {
+    "checkedAt": "2026-12-20T15:08:11.169969+00:00",
+    "status": "passed",
+    "commands": [
+      "pnpm check",
+      "pnpm test",
+      "pnpm audit:content",
+      "pnpm build",
+      "node scripts/growth/verify-http.mjs --run-id 2026-12-20"
+    ],
+    "testFiles": 14,
+    "testsPassed": 138,
+    "contentErrors": 0,
+    "contentWarnings": 0,
+    "generatedSnapshots": 228,
+    "localSourceRoutesHttp200": 228,
+    "localHighSeverityFindings": 0,
+    "coreMissingPrivateHttpChecksPassed": 10,
+    "scope": "Full database-free validation after narrow growth utility repair; no consumer source change",
+    "logSha256": "f1fe8ffdd9de7719a55c688e4b1230d68db8a168ff790624948edd050f51c383",
+    "buildWarnings": [
+      "Existing JavaScript chunk exceeds 500 kB",
+      "pnpm reports ignored package.json patchedDependencies and overrides fields"
+    ],
+    "stagedReleaseGuard": "passed",
+    "newRegressionTests": 2,
+    "preFixLocalEvidencePreserved": [
+      "local-before-fix.json",
+      "http-before-fix.json"
+    ],
+    "intendedFiles": 37,
+    "stagedScope": "Two scoped utility/test source files and growth documentation/records only; root todo, images, product/pricing, protected policy/approval and infrastructure files excluded"
+  },
+  "report": "docs/growth/reports/2026-12-20.md",
+  "latestPublicObservationTotals": {
+    "checked": 240,
+    "http200": 240,
+    "failures": 0
+  },
+  "databaseAccessed": false,
+  "deploymentPerformed": false,
+  "automationModified": false,
+  "rootTodoUnchanged": true,
+  "manualPlansRequestStatus": "outstanding, not included in this autonomous run"
+}

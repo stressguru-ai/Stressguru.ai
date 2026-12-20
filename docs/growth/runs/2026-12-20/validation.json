@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-20T15:08:11.169969+00:00",
+  "status": "passed",
+  "commands": [
+    "pnpm check",
+    "pnpm test",
+    "pnpm audit:content",
+    "pnpm build",
+    "node scripts/growth/verify-http.mjs --run-id 2026-12-20"
+  ],
+  "testFiles": 14,
+  "testsPassed": 138,
+  "contentErrors": 0,
+  "contentWarnings": 0,
+  "generatedSnapshots": 228,
+  "localSourceRoutesHttp200": 228,
+  "localHighSeverityFindings": 0,
+  "coreMissingPrivateHttpChecksPassed": 10,
+  "scope": "Full database-free validation after narrow growth utility repair; no consumer source change",
+  "logSha256": "f1fe8ffdd9de7719a55c688e4b1230d68db8a168ff790624948edd050f51c383",
+  "buildWarnings": [
+    "Existing JavaScript chunk exceeds 500 kB",
+    "pnpm reports ignored package.json patchedDependencies and overrides fields"
+  ],
+  "stagedReleaseGuard": "passed",
+  "newRegressionTests": 2,
+  "preFixLocalEvidencePreserved": [
+    "local-before-fix.json",
+    "http-before-fix.json"
+  ],
+  "intendedFiles": 37,
+  "stagedScope": "Two scoped utility/test source files and growth documentation/records only; root todo, images, product/pricing, protected policy/approval and infrastructure files excluded"
+}

@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-20T15:02:57.905896+00:00",
+  "properties": {
+    "GSC": {
+      "status": "unavailable",
+      "reason": "No authorized StressGuru property connection established in this session"
+    },
+    "GA4": {
+      "status": "unavailable",
+      "reason": "No authorized StressGuru aggregate metric connection established"
+    },
+    "Bing Webmaster": {
+      "status": "unavailable",
+      "reason": "No authorized property connection established"
+    },
+    "App Store attribution": {
+      "status": "unavailable",
+      "reason": "No authorized conversion or installation metrics available"
+    },
+    "keyword volume": {
+      "status": "unavailable",
+      "reason": "Preserved keyword seeds are hypotheses, not measured query demand"
+    }
+  },
+  "organicVisits": null,
+  "appStoreOutboundClicks": null,
+  "installations": null,
+  "mentionRate": null,
+  "citationRate": null,
+  "aiBenchmarkStatus": "25 planned prompts; zero actually observed engine responses",
+  "recoveredAnalyticsInferredFromManusPanel": false
+}

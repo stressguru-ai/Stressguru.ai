@@ -287,8 +287,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/public-new-blogs.json",
     "description": "All 12 additional public articles return homepage initial title/canonical. Existing publication fallback keeps pages available after JS, but no current article snapshot exists in the generated package. Review preserving published source content in snapshots or a scoped public renderer; no rewrite or DB edit authorized here.",
-    "lastObservedAt": "2026-12-13",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-13/audit-summary.json"
+    "lastObservedAt": "2026-12-20",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-20/audit-summary.json"
   },
   {
     "id": "new-blog-remote-image-regression",
@@ -304,8 +304,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/representative-live.json",
     "description": "The public API lists 12 remote blog hero URLs. Existing avatars remain local and correct. An approved asset-localization/data update is needed; this run neither rewrites DB image fields nor alters assets.",
-    "lastObservedAt": "2026-12-13",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-13/representative-live.json"
+    "lastObservedAt": "2026-12-20",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-20/representative-live.json"
   },
   {
     "id": "history-measurement-classification",
@@ -342,7 +342,7 @@
     "type": "infrastructure-review",
     "title": "Investigate two repeatedly unavailable public guide requests",
     "path": "/learn/stress-and-3am-waking",
-    "status": "observed-needs-diagnosis",
+    "status": "recovered-http-observed",
     "requiresApproval": true,
     "risks": [
       "infrastructure"
@@ -358,9 +358,43 @@
       "/learn/stress-and-3am-waking",
       "/learn/apple-watch-does-not-diagnose-stress"
     ],
-    "lastObservedAt": "2026-12-13",
+    "lastObservedAt": "2026-12-20",
     "metrics": null,
     "demand": null,
-    "expectedMetric": "Consistent public HTTP responses and verified cause; no growth outcome inferred"
+    "expectedMetric": "Consistent public HTTP responses and verified cause; no growth outcome inferred",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-20/audit-summary.json",
+    "currentAffectedPathsStillUnavailable": []
+  },
+  {
+    "id": "html-numeric-entity-audit-resilience",
+    "candidateId": "html-numeric-entity-audit-resilience",
+    "type": "agent-utility-fix",
+    "title": "Preserve successful HTTP evidence when numeric HTML entities are invalid",
+    "path": "scripts/growth/crawler.mjs",
+    "status": "validated-delivery-pending",
+    "evidenceObserved": true,
+    "evidenceScore": 100,
+    "impact": 50,
+    "effort": 10,
+    "freshness": 100,
+    "requiresApproval": false,
+    "implemented": true,
+    "implementedAt": "2026-12-20",
+    "measurementObserved": false,
+    "evidenceSource": "docs/growth/runs/2026-12-20/technical-review.md",
+    "expectedMetric": "Offline and loopback fixture correctness; no public traffic or citation improvement inferred",
+    "reversal": "Review then revert decoder validation and its two regression tests; no automated rollback"
+  },
+  {
+    "id": "manual-plans-simplification-2026-12-16",
+    "type": "manual-product-pricing-request",
+    "title": "Complete the explicit December 16 Plans simplification and Panic support correction",
+    "path": "/plans",
+    "status": "manual-request-pending",
+    "explicitUserRequestAvailable": true,
+    "approvalBasis": "User December 16 instruction to simplify and correct free-plan support",
+    "autonomousSensitiveClaimExpansionAllowed": false,
+    "latestObservationArtifact": "docs/growth/runs/2026-12-20/manual-plans-status.json",
+    "description": "No manual source changes were completed before this trigger. Preserve request separately; do not falsely report it shipped or invent broader wearable health detection claims."
   }
 ]

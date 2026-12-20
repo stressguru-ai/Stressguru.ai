@@ -1,0 +1,18 @@
+{
+  "candidateId": "html-numeric-entity-audit-resilience",
+  "authorization": "Standing approved low-risk growth-utility repair; no pricing, product or health claim changed",
+  "files": ["scripts/growth/crawler.mjs", "server/growthCrawler.test.ts"],
+  "before": "Out-of-range decimal HTML entity throws RangeError; crawler reports request-failed and drops HTTP 200, title and canonical",
+  "after": "Invalid Unicode code points become replacement characters; otherwise successful HTTP evidence remains intact",
+  "newRegressionTests": [
+    "Valid decimal entity decoding and invalid range, null, surrogate and overflowing numeric input replacement",
+    "Actual loopback HTTP response retains status 200, title, H1, canonical and valid internal link despite malformed numeric entities"
+  ],
+  "fullValidation": "Passed TypeScript, 138 tests, content audit, production build, 228 source-route HTTP checks and 10 core/missing/private checks",
+  "publicAffectedRouteObserved": false,
+  "growthMeasurementObserved": false,
+  "changesWebsiteServingOrConsumerCopy": false,
+  "deploymentRequiredForUtilityExecution": false,
+  "reversal": "Review then revert only the decoder validation and two regression tests; no automatic rollback",
+  "deliveryStatus": "validated-delivery-pending"
+}

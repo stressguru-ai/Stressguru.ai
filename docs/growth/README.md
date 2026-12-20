@@ -1,6 +1,6 @@
 # StressGuru growth agent, without a dashboard
 
-The autonomous executor is a recurring Manus instruction using `RUNBOOK.md`. The dependency-light Node utilities prepare and validate its work. They do not independently publish articles, impersonate search engines, query the database, deploy AWS, or run a persistent daemon. Recurring activation and GitHub delivery are currently blocked as recorded in `schedule.json` and the initial run report.
+The autonomous executor is the active Sunday Manus instruction using `RUNBOOK.md`, running in this existing conversation. The dependency-light Node utilities prepare and validate its work. They do not independently publish articles, impersonate search engines, query the database, deploy AWS, or run a persistent daemon. After every successfully validated run, the agent must deliver its authorized changes and audit records to `stressguru-ai/Stressguru.ai` on `main` and verify the actual remote commit. Use `latest-run.json` and that run's delivery receipt for current execution and GitHub status; initial reports describe historical blockers.
 
 ## Commands
 

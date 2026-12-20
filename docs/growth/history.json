@@ -195,5 +195,16 @@
     "measurementObserved": false,
     "observationArtifact": "docs/growth/runs/2026-11-15/hero-page-mappings.json",
     "outcome": "Approved mappings observed in served bundle; exact deployment date and growth unmeasured"
+  },
+  {
+    "id": "html-numeric-entity-audit-resilience-2026-12-20",
+    "candidateId": "html-numeric-entity-audit-resilience",
+    "implemented": true,
+    "implementedAt": "2026-12-20",
+    "status": "validated-delivery-pending",
+    "measurementObserved": false,
+    "technicalValidationObserved": true,
+    "outcome": "Invalid decimal code points safely replaced; real loopback HTTP 200/title/canonical evidence retained",
+    "observationArtifact": "docs/growth/runs/2026-12-20/validation.json"
   }
 ]

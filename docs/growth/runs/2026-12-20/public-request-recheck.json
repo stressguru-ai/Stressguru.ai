@@ -1,0 +1,14 @@
+{
+  "origin": "https://stressguru.ai",
+  "observedAt": "2026-12-20T15:07:50.356Z",
+  "javascriptExecuted": false,
+  "methodology": "Initial HTTP HTML only. Request timing is a lab observation, not LCP, INP, CLS or field Core Web Vitals.",
+  "routes": [],
+  "duplicateGroups": [],
+  "totals": {
+    "checked": 0,
+    "http200": 0,
+    "failures": 0
+  },
+  "reason": "One bounded recheck of non-200 initial public observations; the initial audit is preserved unchanged"
+}

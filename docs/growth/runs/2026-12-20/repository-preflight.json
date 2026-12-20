@@ -1,0 +1,22 @@
+{
+  "observedAt": "2026-12-20T15:02:32.741846+00:00",
+  "sourceHead": "98927dec244aea49176a7d4ca6288b74b372c012",
+  "githubMain": "023ff3c2c775371764a08cf4e2bf6a5a8dcc764c",
+  "shippingHead": "023ff3c2c775371764a08cf4e2bf6a5a8dcc764c",
+  "sourceInitialStatus": "M todo.md",
+  "shippingStatus": "",
+  "rootTodoSha256": "ef5a4f5f5088009b8c90a0232fe20efd2e41a52f563a5692aa9a3e44b1b060d9",
+  "sourceImageCount": 54,
+  "sourceImageMismatchesVsGithub": [],
+  "allSourceImagesMatchGithub": true,
+  "remoteWorkPreserved": true,
+  "repository": "stressguru-ai/Stressguru.ai",
+  "branch": "main",
+  "githubAccess": "gh api repository pull and push permissions verified; normal fetch succeeded",
+  "pendingManualRequest": {
+    "date": "2026-12-16",
+    "description": "Simplify Plans display to savings highlights and correct free Relief to Unlimited Panic support* with wearable pairing/detection explanation",
+    "implementationStatus": "not implemented; initial work only inspected files and failed read-only subagent; no source delta exists",
+    "scope": "Separate explicit manual pricing/product request; do not misreport as completed or include unreviewed new capability claims in this autonomous growth run"
+  }
+}

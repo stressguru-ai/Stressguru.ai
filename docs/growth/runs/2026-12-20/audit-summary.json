@@ -1,0 +1,60 @@
+{
+  "observedAt": "2026-12-20T15:08:11.169969+00:00",
+  "initialAuditTotals": {
+    "checked": 240,
+    "http200": 240,
+    "failures": 0
+  },
+  "targetedRequestRecheck": {
+    "artifact": "docs/growth/runs/2026-12-20/public-request-recheck.json",
+    "totals": {
+      "checked": 0,
+      "http200": 0,
+      "failures": 0
+    },
+    "reason": "No unsuccessful initial requests; zero recheck HTTP requests were made"
+  },
+  "allRoutes": {
+    "checked": 240,
+    "http200": 240,
+    "failures": 0
+  },
+  "sourceListed": {
+    "routes": 228,
+    "http200": 228,
+    "routesWithHighIssues": 0,
+    "issueCounts": {
+      "medium:noscript-snapshot": 228
+    }
+  },
+  "additionalPublishedArticles": {
+    "routes": 12,
+    "http200": 12,
+    "routesWithHighIssues": 12,
+    "issueCounts": {
+      "high:canonical-mismatch": 12,
+      "medium:noscript-snapshot": 12
+    }
+  },
+  "additionalArticlePaths": [
+    "/blogs/decision-fatigue-at-work-a-10-minute-reset-for-too-many-choices-muflyb67",
+    "/blogs/how-to-get-out-of-freeze-mode-when-overwhelmed-mvqrghw0",
+    "/blogs/how-to-stop-being-irritable-after-work-mvjmjobv",
+    "/blogs/how-to-stop-crying-at-work-a-private-5-minute-reset-muply6iz",
+    "/blogs/how-to-stop-doomscrolling-at-night-a-10-minute-reset-that-protects-your-sleep-mucr4mie",
+    "/blogs/how-to-stop-email-anxiety-before-it-steals-your-evening-mv6rced4",
+    "/blogs/how-to-stop-feeling-behind-all-the-time-mv9m5bhm",
+    "/blogs/how-to-stop-feeling-overstimulated-mvgria2j",
+    "/blogs/how-to-stop-people-pleasing-at-work-mvtmcgwd",
+    "/blogs/how-to-stop-replaying-a-conversation-in-your-head-muzlzvhm",
+    "/blogs/how-to-stop-the-sunday-scaries-before-monday-muwr6xvn",
+    "/blogs/how-to-take-a-mental-health-day-without-feeling-guilty-mumr2yik"
+  ],
+  "remainingUnavailableRoutes": [],
+  "comparisonDate": "2026-12-13",
+  "comparableSuccessfulInitialObservations": 228,
+  "sameStatusCanonicalTitleAndTextHash": 227,
+  "comparisonScope": "Successful current observations versus successful original December 13 initial-HTML observations; current targeted rechecks retained separately",
+  "javascriptExecuted": false,
+  "growthMeasurementObserved": false
+}

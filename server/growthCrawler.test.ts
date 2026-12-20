@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 // Node audit utilities are intentionally independent of the server/database runtime.
 // @ts-ignore Native ES module utility.
-import { inspectHtml, boundedMap, validateCrawlOrigin, crawlRoutes } from "../scripts/growth/crawler.mjs";
+import { decodeHtml, inspectHtml, boundedMap, validateCrawlOrigin, crawlRoutes } from "../scripts/growth/crawler.mjs";
 import express from "express";
 import { createServer } from "node:http";
 
@@ -14,6 +14,31 @@ describe("growth raw HTML audit", () => {
     expect(result.internalLinks).toEqual(["/sleep-better"]);
     expect(result.issues.map((i: any) => i.code)).toContain("noscript-snapshot");
     expect(result.issues.map((i: any) => i.code)).not.toContain("canonical-mismatch");
+  });
+  it("preserves valid decimal entities and replaces invalid Unicode code points", () => {
+    expect(decodeHtml("&#65; &#128512; &#1114111; &amp; &#39;")).toBe("A 😀 \u{10FFFF} & '");
+    for (const entity of ["&#1114112;", "&#0;", "&#55296;", "&#57343;", `&#${"9".repeat(400)};`]) {
+      expect(decodeHtml(entity)).toBe("\uFFFD");
+    }
+  });
+  it("retains successful real HTTP evidence when HTML contains an out-of-range entity", async () => {
+    const app = express();
+    app.get("/entity-fixture", (_, res) => res.send(`<html><head><title>Entity fixture &#1114112;</title><meta name="description" content="A technical fixture"><link rel="canonical" href="https://stressguru.ai/entity-fixture"></head><body><h1>Entity fixture &#1114112;</h1><p>${"Technical audit fixture. ".repeat(20)} &#1114112;</p><a href="/valid-&#65;">Valid link</a></body></html>`));
+    const server = createServer(app);
+    await new Promise<void>(resolve => server.listen(0, "127.0.0.1", resolve));
+    const address = server.address() as { port: number };
+    try {
+      const audit = await crawlRoutes(`http://127.0.0.1:${address.port}`, ["/entity-fixture"]);
+      expect(audit.totals).toEqual({ checked: 1, http200: 1, failures: 0 });
+      expect(audit.routes[0].status).toBe(200);
+      expect(audit.routes[0].title).toBe("Entity fixture \uFFFD");
+      expect(audit.routes[0].h1s).toEqual(["Entity fixture \uFFFD"]);
+      expect(audit.routes[0].canonical).toBe("https://stressguru.ai/entity-fixture");
+      expect(audit.routes[0].internalLinks).toEqual(["/valid-A"]);
+      expect(audit.routes[0].issues.map((issue: any) => issue.code)).not.toContain("request-failed");
+    } finally {
+      await new Promise<void>(resolve => server.close(() => resolve()));
+    }
   });
   it("does not count head-only text as meaningful body content", () => {
     const result = inspectHtml(`<html><head><title>${"Long metadata. ".repeat(40)}</title></head><body><div id="root"></div></body></html>`, "https://stressguru.ai/app");

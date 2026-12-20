@@ -1,7 +1,12 @@
 import { createHash } from "node:crypto";
 
 export function decodeHtml(value = "") {
-  return String(value).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+  return String(value).replace(/&#(\d+);/g, (_, n) => {
+    const codePoint = Number(n);
+    const valid = Number.isInteger(codePoint) && codePoint > 0 && codePoint <= 0x10FFFF &&
+      !(codePoint >= 0xD800 && codePoint <= 0xDFFF);
+    return valid ? String.fromCodePoint(codePoint) : "\uFFFD";
+  })
     .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ");
 }
