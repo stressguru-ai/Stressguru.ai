@@ -1,7 +1,10 @@
 {
   "candidateId": "html-numeric-entity-audit-resilience",
   "authorization": "Standing approved low-risk growth-utility repair; no pricing, product or health claim changed",
-  "files": ["scripts/growth/crawler.mjs", "server/growthCrawler.test.ts"],
+  "files": [
+    "scripts/growth/crawler.mjs",
+    "server/growthCrawler.test.ts"
+  ],
   "before": "Out-of-range decimal HTML entity throws RangeError; crawler reports request-failed and drops HTTP 200, title and canonical",
   "after": "Invalid Unicode code points become replacement characters; otherwise successful HTTP evidence remains intact",
   "newRegressionTests": [
@@ -14,5 +17,7 @@
   "changesWebsiteServingOrConsumerCopy": false,
   "deploymentRequiredForUtilityExecution": false,
   "reversal": "Review then revert only the decoder validation and two regression tests; no automatic rollback",
-  "deliveryStatus": "validated-delivery-pending"
+  "deliveryStatus": "delivered-verified",
+  "payloadSha": "55b5b9ade7af45a1b5716b3cfc575821674bbee7",
+  "verifiedAt": "2026-12-20T15:09:51.220883+00:00"
 }

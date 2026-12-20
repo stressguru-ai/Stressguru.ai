@@ -371,7 +371,7 @@
     "type": "agent-utility-fix",
     "title": "Preserve successful HTTP evidence when numeric HTML entities are invalid",
     "path": "scripts/growth/crawler.mjs",
-    "status": "validated-delivery-pending",
+    "status": "delivered-verified-awaiting-growth-measurement",
     "evidenceObserved": true,
     "evidenceScore": 100,
     "impact": 50,
@@ -383,7 +383,12 @@
     "measurementObserved": false,
     "evidenceSource": "docs/growth/runs/2026-12-20/technical-review.md",
     "expectedMetric": "Offline and loopback fixture correctness; no public traffic or citation improvement inferred",
-    "reversal": "Review then revert decoder validation and its two regression tests; no automated rollback"
+    "reversal": "Review then revert decoder validation and its two regression tests; no automated rollback",
+    "deliveryRepository": "stressguru-ai/Stressguru.ai",
+    "deliverySha": "55b5b9ade7af45a1b5716b3cfc575821674bbee7",
+    "deliveredAt": "2026-12-20T15:09:51.220883+00:00",
+    "githubPushed": true,
+    "deliveryBlocker": null
   },
   {
     "id": "manual-plans-simplification-2026-12-16",

@@ -1,7 +1,7 @@
 {
   "runId": "2026-12-20",
-  "updatedAt": "2026-12-20T15:08:11.169969+00:00",
-  "stage": "validated-delivery-pending",
+  "updatedAt": "2026-12-20T15:10:36.525129+00:00",
+  "stage": "delivered-verified",
   "repositoryScope": "Derived from checked-in sitemap, route source, generated guide/blog JSON, and local image files. This is not live AWS, deployment, crawl, analytics, or database evidence.",
   "counts": {
     "publicRoutes": 228,
@@ -42,15 +42,20 @@
   "metricsStatus": "unavailable",
   "aiBenchmarkStatus": "untested",
   "github": {
-    "status": "delivery-pending",
+    "status": "delivered-verified",
     "repository": "stressguru-ai/Stressguru.ai",
     "branch": "main",
-    "sha": null,
+    "sha": "55b5b9ade7af45a1b5716b3cfc575821674bbee7",
+    "verifiedPayloadSha": "55b5b9ade7af45a1b5716b3cfc575821674bbee7",
+    "sourceAuditCommit": "28eb74e4e39bd3fc3b2fe7832c1cd3ce549368c6",
+    "verifiedAt": "2026-12-20T15:09:51.220883+00:00",
+    "verificationMethod": "git ls-remote, fetched origin/main, GitHub API ref and all exact intended source blob checks",
     "failedStage": null,
-    "startingMain": "023ff3c2c775371764a08cf4e2bf6a5a8dcc764c"
+    "receiptArtifact": "docs/growth/runs/2026-12-20/github-delivery.json",
+    "verificationScope": "Exact delivered utility and audit payload on main; receipt tip verified separately after its normal push"
   },
   "schedule": "enabled",
-  "nextStage": "Deliver validated narrow utility correction and records to GitHub main, then verify and ship receipt; no AWS deployment",
+  "nextStage": "Separate deployment agent handles AWS. Manual Plans simplification/Panic correction remains outstanding; article coverage, remote blog images and measurement require separate follow-up.",
   "applicationSourceChanged": false,
   "growthUtilitySourceChanged": true,
   "implementedChanges": [

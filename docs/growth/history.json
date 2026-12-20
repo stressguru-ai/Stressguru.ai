@@ -201,10 +201,15 @@
     "candidateId": "html-numeric-entity-audit-resilience",
     "implemented": true,
     "implementedAt": "2026-12-20",
-    "status": "validated-delivery-pending",
+    "status": "delivered-verified-awaiting-growth-measurement",
     "measurementObserved": false,
     "technicalValidationObserved": true,
     "outcome": "Invalid decimal code points safely replaced; real loopback HTTP 200/title/canonical evidence retained",
-    "observationArtifact": "docs/growth/runs/2026-12-20/validation.json"
+    "observationArtifact": "docs/growth/runs/2026-12-20/validation.json",
+    "deliveryRepository": "stressguru-ai/Stressguru.ai",
+    "deliverySha": "55b5b9ade7af45a1b5716b3cfc575821674bbee7",
+    "deliveredAt": "2026-12-20T15:09:51.220883+00:00",
+    "githubPushed": true,
+    "deliveryBlocker": null
   }
 ]
