@@ -1,7 +1,7 @@
 {
   "id": "robots-meta-first-match-false-negative",
   "observedAt": "2026-12-27T15:09:09.802686+00:00",
-  "status": "validated-delivery-pending",
+  "status": "delivered-verified",
   "files": [
     "scripts/growth/crawler.mjs",
     "server/growthCrawler.test.ts"
@@ -21,5 +21,7 @@
   "productionIndexingOrGrowthImprovementMeasured": false,
   "websiteDirectivesChanged": false,
   "risk": "low; internal audit diagnostics only",
-  "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives."
+  "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives.",
+  "deliverySha": "7aeac948039096d95024c1798af331d538b156bb",
+  "verifiedAt": "2026-12-27T15:10:03.359012+00:00"
 }

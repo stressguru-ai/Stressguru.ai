@@ -408,7 +408,7 @@
     "type": "agent-utility-fix",
     "title": "Inspect every robots meta tag for noindex regardless of order or case",
     "path": "scripts/growth/crawler.mjs",
-    "status": "validated-delivery-pending",
+    "status": "delivered-verified-awaiting-growth-measurement",
     "evidenceObserved": true,
     "evidenceScore": 100,
     "impact": 50,
@@ -420,6 +420,11 @@
     "measurementObserved": false,
     "evidenceSource": "docs/growth/runs/2026-12-27/technical-review.md",
     "expectedMetric": "Fixture and loopback audit correctness; no observed public indexing or traffic change",
-    "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives."
+    "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives.",
+    "deliveryRepository": "stressguru-ai/Stressguru.ai",
+    "deliverySha": "7aeac948039096d95024c1798af331d538b156bb",
+    "deliveredAt": "2026-12-27T15:10:03.359012+00:00",
+    "githubPushed": true,
+    "deliveryBlocker": null
   }
 ]

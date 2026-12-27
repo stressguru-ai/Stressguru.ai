@@ -217,11 +217,16 @@
     "candidateId": "robots-meta-first-match-false-negative",
     "implemented": true,
     "implementedAt": "2026-12-27",
-    "status": "validated-delivery-pending",
+    "status": "delivered-verified-awaiting-growth-measurement",
     "measurementObserved": false,
     "technicalValidationObserved": true,
     "outcome": "Five new cases cover duplicate tag order, mixed case, index-only controls and real loopback HTTP evidence",
     "observationArtifact": "docs/growth/runs/2026-12-27/robots-meta-fix.json",
-    "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives."
+    "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives.",
+    "deliveryRepository": "stressguru-ai/Stressguru.ai",
+    "deliverySha": "7aeac948039096d95024c1798af331d538b156bb",
+    "deliveredAt": "2026-12-27T15:10:03.359012+00:00",
+    "githubPushed": true,
+    "deliveryBlocker": null
   }
 ]
