@@ -287,8 +287,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/public-new-blogs.json",
     "description": "All 12 additional public articles return homepage initial title/canonical. Existing publication fallback keeps pages available after JS, but no current article snapshot exists in the generated package. Review preserving published source content in snapshots or a scoped public renderer; no rewrite or DB edit authorized here.",
-    "lastObservedAt": "2026-12-20",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-20/audit-summary.json"
+    "lastObservedAt": "2026-12-27",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-27/audit-summary.json"
   },
   {
     "id": "new-blog-remote-image-regression",
@@ -304,8 +304,8 @@
     "freshness": 100,
     "evidenceSource": "docs/growth/runs/2026-11-08/representative-live.json",
     "description": "The public API lists 12 remote blog hero URLs. Existing avatars remain local and correct. An approved asset-localization/data update is needed; this run neither rewrites DB image fields nor alters assets.",
-    "lastObservedAt": "2026-12-20",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-20/representative-live.json"
+    "lastObservedAt": "2026-12-27",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-27/representative-live.json"
   },
   {
     "id": "history-measurement-classification",
@@ -358,11 +358,11 @@
       "/learn/stress-and-3am-waking",
       "/learn/apple-watch-does-not-diagnose-stress"
     ],
-    "lastObservedAt": "2026-12-20",
+    "lastObservedAt": "2026-12-27",
     "metrics": null,
     "demand": null,
     "expectedMetric": "Consistent public HTTP responses and verified cause; no growth outcome inferred",
-    "latestObservationArtifact": "docs/growth/runs/2026-12-20/audit-summary.json",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-27/audit-summary.json",
     "currentAffectedPathsStillUnavailable": []
   },
   {
@@ -399,7 +399,27 @@
     "explicitUserRequestAvailable": true,
     "approvalBasis": "User December 16 instruction to simplify and correct free-plan support",
     "autonomousSensitiveClaimExpansionAllowed": false,
-    "latestObservationArtifact": "docs/growth/runs/2026-12-20/manual-plans-status.json",
+    "latestObservationArtifact": "docs/growth/runs/2026-12-27/manual-plans-status.json",
     "description": "No manual source changes were completed before this trigger. Preserve request separately; do not falsely report it shipped or invent broader wearable health detection claims."
+  },
+  {
+    "id": "robots-meta-first-match-false-negative",
+    "candidateId": "robots-meta-first-match-false-negative",
+    "type": "agent-utility-fix",
+    "title": "Inspect every robots meta tag for noindex regardless of order or case",
+    "path": "scripts/growth/crawler.mjs",
+    "status": "validated-delivery-pending",
+    "evidenceObserved": true,
+    "evidenceScore": 100,
+    "impact": 50,
+    "effort": 10,
+    "freshness": 100,
+    "requiresApproval": false,
+    "implemented": true,
+    "implementedAt": "2026-12-27",
+    "measurementObserved": false,
+    "evidenceSource": "docs/growth/runs/2026-12-27/technical-review.md",
+    "expectedMetric": "Fixture and loopback audit correctness; no observed public indexing or traffic change",
+    "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives."
   }
 ]

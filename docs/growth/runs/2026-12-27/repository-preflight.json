@@ -1,0 +1,27 @@
+{
+  "observedAt": "2026-12-27T15:02:54.118115+00:00",
+  "sourceHead": "36d03b1b2e279ca68b485eb77972e8be1fda002b",
+  "remoteMain": "6f80a589b45c00091a7c81ccf5e20c49e2ed622d",
+  "shippingHead": "6f80a589b45c00091a7c81ccf5e20c49e2ed622d",
+  "shippingStatus": "",
+  "sourceStatus": "M todo.md\n?? docs/growth/runs/2026-12-27/",
+  "repository": "stressguru-ai/Stressguru.ai",
+  "branch": "main",
+  "permissionsVerifiedBy": "gh api repository permissions: pull and push true",
+  "images": {
+    "localCount": 54,
+    "allMatchRemoteMain": true,
+    "mismatches": []
+  },
+  "protectedSha256": {
+    "todo.md": "ef5a4f5f5088009b8c90a0232fe20efd2e41a52f563a5692aa9a3e44b1b060d9",
+    "docs/growth/policy.json": "e06aee66891a7f235e2f07645071895be651a555a57a0788e200284b9432c9b2",
+    "docs/growth/approvals.json": "00dc172ba95fd220a3878ceabaa14c9be0eff5b5b4be67b011fe6ec5b75fe6e5",
+    "docs/growth/RUNBOOK.md": "39b79006e4880165a79d059ac4ba50c81895cecad93c0a1243b9a138e954ff95",
+    "shared/plan-pricing.json": "1be09fc0f9642141fae2e62ef09700fca5c9d576c02f086cbed8cc0908167a45",
+    "client/src/pages/Home.tsx": "d2c8d21e8bfe241c574b21ddd7124872e7453efe9066ae378730a67e5e381720",
+    "client/src/pages/Plans.tsx": "19b2a5fc057d606928de74c1395db43f7199c430a4013b80ea8df9c5bad535ee",
+    "client/src/pages/gurus/AnxietyGuru.tsx": "a8067a9858cec056a5f9292dcb7ba03afb5e1509ded1640cb0d4309084199f92",
+    "client/src/pages/gurus/RelationshipGuru.tsx": "75834b35f01a03bea055fce54e45300a82a7c67568ea7891bb2b1f325535e1ae"
+  }
+}

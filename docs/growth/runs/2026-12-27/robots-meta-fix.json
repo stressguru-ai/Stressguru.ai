@@ -1,0 +1,25 @@
+{
+  "id": "robots-meta-first-match-false-negative",
+  "observedAt": "2026-12-27T15:09:09.802686+00:00",
+  "status": "validated-delivery-pending",
+  "files": [
+    "scripts/growth/crawler.mjs",
+    "server/growthCrawler.test.ts"
+  ],
+  "before": "Only the first robots meta was checked; index before noindex hid the later restriction. Mixed-case robots names also escaped this diagnostic.",
+  "after": "All matching robots meta tags inspected case-insensitively; a noindex in any tag generates one diagnostic.",
+  "preFixRegressionResult": {
+    "totalCases": 20,
+    "failures": 3,
+    "passed": 17
+  },
+  "postFixRegressionCasesAdded": 5,
+  "realLoopbackHttpCovered": true,
+  "preFixLogSha256": "f1cc2fe6f90499e0897c135a06df5dd206aedd5cfc42a4804620581053568a91",
+  "publicPageAffectedEstablished": false,
+  "localBuiltPagesWithDuplicateRobotsObserved": 0,
+  "productionIndexingOrGrowthImprovementMeasured": false,
+  "websiteDirectivesChanged": false,
+  "risk": "low; internal audit diagnostics only",
+  "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives."
+}

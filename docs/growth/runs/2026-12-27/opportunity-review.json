@@ -1,0 +1,62 @@
+{
+  "reviewedAt": "2026-12-27T15:09:09.802686+00:00",
+  "method": "Component assessments on a 0\u2013100 judgment scale, not measured demand or growth. Missing demand and competitive opportunity stay null and are not scored positively. Permission gates override component values; no forced quota.",
+  "items": [
+    {
+      "id": "new-published-blog-snapshot-coverage",
+      "icpRelevance": 95,
+      "acquisitionOrDiagnosticValue": 90,
+      "confidence": 100,
+      "effort": 55,
+      "verifiedDemand": null,
+      "competitiveOpportunity": null,
+      "disposition": "review-gated",
+      "rationale": "12 additional article routes retain homepage canonicals in initial HTML; preserve published content during any reviewed remedy."
+    },
+    {
+      "id": "analytics-baseline",
+      "icpRelevance": 90,
+      "acquisitionOrDiagnosticValue": 95,
+      "confidence": 100,
+      "effort": 50,
+      "verifiedDemand": null,
+      "competitiveOpportunity": null,
+      "disposition": "access-blocked",
+      "rationale": "No authorized analytics import or property established; metrics stay null."
+    },
+    {
+      "id": "new-blog-remote-image-regression",
+      "icpRelevance": 85,
+      "acquisitionOrDiagnosticValue": 75,
+      "confidence": 100,
+      "effort": 35,
+      "verifiedDemand": null,
+      "competitiveOpportunity": null,
+      "disposition": "review-gated",
+      "rationale": "12 public hero URLs remain remote; no database or asset changes permitted in this run."
+    },
+    {
+      "id": "snapshot-rendered-parity",
+      "icpRelevance": 85,
+      "acquisitionOrDiagnosticValue": 85,
+      "confidence": 80,
+      "effort": 60,
+      "verifiedDemand": null,
+      "competitiveOpportunity": null,
+      "disposition": "needs-rendered-review",
+      "rationale": "Existing noscript summary strategy remains; no full SSR or indexing claim."
+    },
+    {
+      "id": "robots-meta-first-match-false-negative",
+      "icpRelevance": 35,
+      "acquisitionOrDiagnosticValue": 40,
+      "confidence": 100,
+      "effort": 10,
+      "verifiedDemand": null,
+      "competitiveOpportunity": null,
+      "disposition": "implemented-low-risk",
+      "rationale": "Verified diagnostic false-negative, repaired without changing website directives."
+    }
+  ],
+  "manualPlansRequest": "Existing explicit user request preserved separately as pending; not completed in this autonomous run."
+}

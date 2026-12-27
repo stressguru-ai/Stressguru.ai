@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-27T15:09:09.802686+00:00",
+  "status": "passed",
+  "commands": [
+    "pnpm check",
+    "pnpm test",
+    "pnpm audit:content",
+    "pnpm build",
+    "node scripts/growth/verify-http.mjs --run-id 2026-12-27"
+  ],
+  "testsPassed": 143,
+  "testFiles": 14,
+  "newRegressionCases": 5,
+  "contentErrors": 0,
+  "contentWarnings": 0,
+  "generatedSnapshots": 228,
+  "localSourceRoutesHttp200": 228,
+  "localHighSeverityFindings": 0,
+  "coreMissingPrivateHttpChecksPassed": 10,
+  "logSha256": "921116d69be933b1000f3c40a62dbff78e9dcde041098b04d14add130f16d530",
+  "preFixEvidence": [
+    "local-before-fix.json",
+    "http-before-fix.json",
+    "validation-before-fix.json"
+  ],
+  "buildWarnings": [
+    "Existing JavaScript chunk exceeds 500 kB",
+    "pnpm reports ignored package.json patchedDependencies and overrides fields"
+  ],
+  "stagedReleaseGuard": "passed",
+  "databaseAccessed": false,
+  "scope": "Full post-fix database-free validation. Two audit/test files changed; no consumer application source changed.",
+  "intendedFiles": 36
+}

@@ -15,6 +15,34 @@ describe("growth raw HTML audit", () => {
     expect(result.issues.map((i: any) => i.code)).toContain("noscript-snapshot");
     expect(result.issues.map((i: any) => i.code)).not.toContain("canonical-mismatch");
   });
+  it.each([
+    '<meta name="robots" content="index, follow"><meta name="robots" content="noindex">',
+    '<meta name="robots" content="noindex"><meta name="robots" content="index, follow">',
+    '<meta name="ROBOTS" content="index"><meta name="Robots" content="NOINDEX, follow">',
+  ])("reports noindex in any robots tag regardless of order or case: %s", tags => {
+    const result = inspectHtml(`<html><head>${tags}</head><body><h1>Fixture</h1></body></html>`, "https://stressguru.ai/robots-fixture");
+    expect(result.issues.filter((issue: any) => issue.code === "noindex")).toHaveLength(1);
+  });
+  it("does not infer noindex from unrelated metadata or index-only robots tags", () => {
+    const result = inspectHtml('<meta name="description" content="noindex"><meta name="robots" content="index, follow"><meta name="robots" content="max-image-preview:large"><h1>Fixture</h1>', "https://stressguru.ai/robots-fixture");
+    expect(result.issues.map((issue: any) => issue.code)).not.toContain("noindex");
+  });
+  it("preserves HTTP evidence while reporting a later robots noindex tag", async () => {
+    const app = express();
+    app.get("/robots-fixture", (_, res) => res.send('<title>Robots fixture</title><meta name="robots" content="index"><meta name="robots" content="noindex"><link rel="canonical" href="https://stressguru.ai/robots-fixture"><h1>Robots fixture</h1>'));
+    const server = createServer(app);
+    await new Promise<void>(resolve => server.listen(0, "127.0.0.1", resolve));
+    const address = server.address() as { port: number };
+    try {
+      const audit = await crawlRoutes(`http://127.0.0.1:${address.port}`, ["/robots-fixture"]);
+      expect(audit.totals).toEqual({ checked: 1, http200: 1, failures: 0 });
+      expect(audit.routes[0].title).toBe("Robots fixture");
+      expect(audit.routes[0].canonical).toBe("https://stressguru.ai/robots-fixture");
+      expect(audit.routes[0].issues.map((issue: any) => issue.code)).toContain("noindex");
+    } finally {
+      await new Promise<void>(resolve => server.close(() => resolve()));
+    }
+  });
   it("preserves valid decimal entities and replaces invalid Unicode code points", () => {
     expect(decodeHtml("&#65; &#128512; &#1114111; &amp; &#39;")).toBe("A 😀 \u{10FFFF} & '");
     for (const entity of ["&#1114112;", "&#0;", "&#55296;", "&#57343;", `&#${"9".repeat(400)};`]) {

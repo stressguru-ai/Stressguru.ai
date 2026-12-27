@@ -59,7 +59,8 @@ export function inspectHtml(html, requestedUrl, { status = 200, finalUrl = reque
   const title = decodeHtml(html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? "");
   if (!title) add("missing-title", "high", "No initial HTML title");
   if (!getMeta("description")) add("missing-description", "medium", "No initial HTML description");
-  if (/noindex/i.test(getMeta("robots") ?? "")) add("noindex", "high", "Public URL has noindex metadata");
+  const robotsMetas = metas.filter(m => [m.name, m.property].some(value => value?.toLowerCase() === "robots"));
+  if (robotsMetas.some(m => /noindex/i.test(m.content ?? ""))) add("noindex", "high", "Public URL has noindex metadata");
   const isNonContentImage = m => m["aria-hidden"] === "true" || ["presentation", "none"].includes(m.role) ||
     (m.width === "1" && m.height === "1" && /display\s*:\s*none|visibility\s*:\s*hidden/i.test(m.style ?? ""));
   if (imagePaths.some(m => !isNonContentImage(m) && !Object.hasOwn(m, "alt"))) add("image-alt", "medium", "At least one content image has no alt attribute; decorative alt values require contextual review");

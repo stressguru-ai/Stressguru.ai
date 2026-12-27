@@ -211,5 +211,17 @@
     "deliveredAt": "2026-12-20T15:09:51.220883+00:00",
     "githubPushed": true,
     "deliveryBlocker": null
+  },
+  {
+    "id": "robots-meta-first-match-false-negative-2026-12-27",
+    "candidateId": "robots-meta-first-match-false-negative",
+    "implemented": true,
+    "implementedAt": "2026-12-27",
+    "status": "validated-delivery-pending",
+    "measurementObserved": false,
+    "technicalValidationObserved": true,
+    "outcome": "Five new cases cover duplicate tag order, mixed case, index-only controls and real loopback HTTP evidence",
+    "observationArtifact": "docs/growth/runs/2026-12-27/robots-meta-fix.json",
+    "reversal": "Review and revert the all-tag robots check and its five regression cases; do not change public indexing directives."
   }
 ]

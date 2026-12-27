@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-27T15:03:21.342319+00:00",
+  "status": "passed",
+  "commands": [
+    "pnpm check",
+    "pnpm test",
+    "pnpm audit:content",
+    "pnpm build",
+    "node scripts/growth/verify-http.mjs --run-id 2026-12-27"
+  ],
+  "testsPassed": 138,
+  "testFiles": 14,
+  "contentErrors": 0,
+  "contentWarnings": 0,
+  "generatedSnapshots": 228,
+  "localSourceRoutesHttp200": 228,
+  "localHighSeverityFindings": 0,
+  "coreMissingPrivateHttpChecksPassed": 10,
+  "logSha256": "362286d5c1478b7048a954982b73ddc85bbbffd52633cb33a2ed8f1bb4bea4b6",
+  "buildWarnings": [
+    "Existing JavaScript chunk exceeds 500 kB",
+    "pnpm reports ignored package.json patchedDependencies and overrides fields"
+  ],
+  "databaseAccessed": false,
+  "stagedReleaseGuard": "pending",
+  "scope": "Current unchanged application source and actual production static helper; offline/mocked tests and loopback snapshots only, not AWS build/deployment"
+}

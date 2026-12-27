@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-27T15:03:21.342319+00:00",
+  "availableToolsChecked": "Cross-server analytics tool discovery returned no GSC, GA4, Bing Webmaster or App Store reporting tool; no authorized StressGuru property established",
+  "properties": {
+    "GSC": {
+      "status": "unavailable",
+      "reason": "No authorized property/reporting connection or aggregate import available to this execution"
+    },
+    "GA4": {
+      "status": "unavailable",
+      "reason": "No authorized property/reporting connection or aggregate import available to this execution"
+    },
+    "Bing Webmaster": {
+      "status": "unavailable",
+      "reason": "No authorized property/reporting connection or aggregate import available to this execution"
+    },
+    "App Store attribution": {
+      "status": "unavailable",
+      "reason": "No authorized property/reporting connection or aggregate import available to this execution"
+    },
+    "keyword volume": {
+      "status": "unavailable",
+      "reason": "No authorized property/reporting connection or aggregate import available to this execution"
+    }
+  },
+  "organicVisits": null,
+  "appStoreOutboundClicks": null,
+  "installations": null,
+  "mentionRate": null,
+  "citationRate": null,
+  "aiBenchmarkStatus": "25 fixed planned prompts, zero actual observed engine responses",
+  "keywordCandidates": {
+    "commercial": 30,
+    "sourceDerivedProblems": 671,
+    "measuredDemand": null
+  },
+  "recoveredAnalyticsInferredFromManusPanel": false,
+  "loginStarted": false
+}
